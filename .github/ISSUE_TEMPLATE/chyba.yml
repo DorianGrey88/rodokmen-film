@@ -1,0 +1,28 @@
+name: Něco nefunguje
+description: Zasekli jste se nebo výsledek vypadá špatně.
+body:
+  - type: markdown
+    attributes:
+      value: Počítejte s tím, že tuhle stránku uvidí každý. Jména z rodiny nahraďte Novákovými.
+  - type: textarea
+    attributes:
+      label: Co jste chtěli udělat a co se stalo
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Chybový výpis
+      description: Smažte z něj cesty s vaším jménem a cokoli o rodině.
+      render: text
+  - type: dropdown
+    attributes:
+      label: Počítač
+      options: [Windows, Mac, Linux]
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Soukromí
+      options:
+        - label: Není tu jméno, místo ani fotka ze skutečné rodiny, ani cesta s mým jménem.
+          required: true

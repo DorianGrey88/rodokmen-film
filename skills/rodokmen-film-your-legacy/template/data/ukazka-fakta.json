@@ -1,0 +1,22 @@
+{
+  "_popis": "UKÁZKA data/fakta.json: o koho a o co se která scéna opírá. Podle toho npm run fakta pozná, kterých scén se změna v rodokmenu týká.",
+  "scenes": {
+    "scene-01-kovarna": {
+      "osoby": [
+        "jan-novak-1890",
+        "frantisek-novak-1921"
+      ],
+      "zapisy": [
+        "ukazka_krest_jan_novak_1890"
+      ],
+      "texty": [
+        "pribeh:posledni-kovar"
+      ]
+    },
+    "scene-02-konec": {
+      "osoby": [],
+      "zapisy": [],
+      "texty": []
+    }
+  }
+}

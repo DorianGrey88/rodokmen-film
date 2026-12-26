@@ -1,0 +1,91 @@
+{
+  "$schema": "./script.schema.json",
+  "verzeFormatu": 1,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "voice": {
+    "provider": "zadny",
+    "voiceId": "",
+    "leadInSeconds": 1.2,
+    "tailSeconds": 1.6,
+    "captions": "auto",
+    "volume": 1,
+    "pronounce": {}
+  },
+  "music": [],
+  "sounds": {
+    "kovarna": {
+      "file": null,
+      "volume": 0.5,
+      "gain": 1,
+      "popis": "oheň a ticho dílny"
+    },
+    "kladivo": {
+      "file": null,
+      "volume": 0.8,
+      "gain": 1,
+      "popis": "jeden čistý úder na kovadlinu"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene-01-kovarna",
+      "component": "KovarnaScene",
+      "title": "Kovárna",
+      "narrationText": "Slyšíte to? Takhle začínal v kovárně každý den, ještě za tmy. Václav Novák ví přesně, kolik ran železo potřebuje. O jednu víc a praskne. O jednu míň a kůň ztratí podkovu. Teprve když rozední, kladivo na chvíli odloží. Za oknem začíná den a s ním přijdou první sousedé.",
+      "onScreenText": "Kovárna začínala ještě za tmy.",
+      "durationInSeconds": 27,
+      "anchors": [
+        { "name": "zacatek", "atPercent": 0 },
+        { "name": "kovar", "atPercent": 25, "word": "Václav" },
+        { "name": "rany", "atPercent": 40, "word": "praskne" },
+        { "name": "odlozi", "atPercent": 64, "word": "rozední" },
+        { "name": "svita", "atPercent": 80, "word": "oknem" },
+        { "name": "konec", "atPercent": 100 }
+      ],
+      "breaths": [
+        {
+          "after": "podkovu",
+          "seconds": 1.6,
+          "why": "poslední rána dozní a kovář se podívá na hotové železo"
+        }
+      ],
+      "audio": {
+        "ambience": [
+          { "sound": "kovarna", "from": "zacatek", "to": "konec", "fade": 1.5 }
+        ],
+        "sfx": [
+          { "sound": "kladivo", "podle": "udery" }
+        ]
+      },
+      "props": {
+        "udery": [
+          { "at": "zacatek", "sekundy": [1, 2.2, 3.4, 4.6, 5.8] },
+          { "at": "kovar", "sekundy": [0.4, 1.7, 3, 4.3] },
+          { "at": "rany", "sekundy": [1.5, 2.8, 4.1, 5.4] }
+        ],
+        "captions": [
+          {
+            "from": "kovar",
+            "to": "rany",
+            "fromOffsetSeconds": 0.6,
+            "toOffsetSeconds": 1.2,
+            "title": "Václav Novák",
+            "sub": "kovář, vymyšlená postava"
+          }
+        ],
+        "corner": [
+          {
+            "from": "zacatek",
+            "to": "kovar",
+            "fromOffsetSeconds": 1,
+            "toOffsetSeconds": -0.4,
+            "year": "1786",
+            "place": "vesnická kovárna"
+          }
+        ]
+      }
+    }
+  ]
+}

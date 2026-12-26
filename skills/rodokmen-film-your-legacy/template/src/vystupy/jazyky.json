@@ -1,0 +1,64 @@
+{
+  "cs": {
+    "predlozky": ["za", "na", "do", "od", "po", "ke", "ku", "ve", "ze", "nad", "pod", "pro", "při", "bez", "přes", "před", "mezi", "kolem", "podle"],
+    "jednopismenne": "ksvzouai",
+    "zkratky": ["čp.", "č.", "str.", "sv.", "p.", "r."],
+    "jednotky": ["kg", "g", "km", "m", "cm", "mm", "let", "Kč", "%"],
+    "spojky": [
+      "a",
+      "ale",
+      "že",
+      "protože",
+      "aby",
+      "když",
+      "který",
+      "která",
+      "které",
+      "kde",
+      "jen",
+      "nebo",
+      "než"
+    ]
+  },
+  "sk": {
+    "predlozky": ["za", "na", "do", "od", "po", "ku", "vo", "zo", "so", "nad", "pod", "pre", "pri", "bez", "cez", "pred", "medzi", "okolo", "podľa"],
+    "jednopismenne": "ksvzouai",
+    "zkratky": ["č.", "str.", "sv.", "p.", "r."],
+    "jednotky": ["kg", "g", "km", "m", "cm", "mm", "rokov", "Kčs", "€", "%"],
+    "spojky": [
+      "a",
+      "ale",
+      "že",
+      "lebo",
+      "pretože",
+      "aby",
+      "keď",
+      "ktorý",
+      "ktorá",
+      "ktoré",
+      "kde",
+      "len",
+      "alebo",
+      "než",
+      "ako"
+    ]
+  },
+  "en": {
+    "predlozky": ["the", "an", "of", "to", "in", "on", "at", "by", "for", "from", "with", "into", "over", "under"],
+    "jednopismenne": "ai",
+    "zkratky": ["No.", "St.", "Mr.", "Mrs.", "p."],
+    "jednotky": ["kg", "g", "km", "m", "cm", "mm", "%"],
+    "spojky": [
+      "and",
+      "but",
+      "that",
+      "because",
+      "when",
+      "who",
+      "which",
+      "where",
+      "or",
+      "if"
+    ]
+  }
+}

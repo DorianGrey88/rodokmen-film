@@ -1,0 +1,14 @@
+name: Nápad
+description: Co by mělo jít a nejde.
+body:
+  - type: textarea
+    attributes:
+      label: Komu by to pomohlo a k čemu
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Soukromí
+      options:
+        - label: Není tu jméno, místo ani fotka ze skutečné rodiny, ani cesta s mým jménem.
+          required: true

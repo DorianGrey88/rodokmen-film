@@ -1,0 +1,45 @@
+{
+  "verze": 1,
+  "nazev": "Novákovi",
+  "puvod": "",
+  "hlavniOsoba": "petr",
+  "lide": [
+    { "id": "petr", "jmeno": "Petr Novák", "pohlavi": "m", "zije": true, "otec": "josef" },
+    { "id": "josef", "jmeno": "Josef Novák", "pohlavi": "m", "zije": true, "narozeni": "1952", "otec": "frantisek", "matka": "marie" },
+    {
+      "id": "frantisek", "jmeno": "František Novák", "pohlavi": "m", "zije": false,
+      "narozeni": { "kdy": "9. října 1921", "kde": "Holice čp. 112" }, "umrti": { "kdy": "1989", "kde": "Holice" },
+      "povolani": ["zámečník"], "fakta": ["vyučil se v kovárně svého otce"]
+    },
+    {
+      "id": "marie", "jmeno": "Marie Nováková", "rodnePrijmeni": "Králová", "pohlavi": "f", "zije": false,
+      "narozeni": { "kdy": "2. 3. 1925", "kde": "Holice" }, "umrti": { "kdy": "2012" },
+      "svoleni": { "kdo": "syn Josef", "kdy": "2026-12-20" }
+    },
+    { "id": "karel", "jmeno": "Karel Novák", "pohlavi": "m", "zije": false, "pribuzny": { "komu": "frantisek", "jak": "bratr" } }
+  ],
+  "svatby": [{ "a": "frantisek", "b": "marie", "kdy": "asi 1950", "kde": "Holice" }],
+  "vzpominky": [
+    {
+      "nadpis": "Kleště z kovárny",
+      "text": "Když se v roce 1953 kovárna zavřela, František si domů odnesl jen kleště. Vytahoval s nimi z trouby pečené brambory a tvrdil, že jinak nejsou dobré.",
+      "kdo": "syn Josef", "kdy": "2026-12-20", "oKom": ["frantisek"]
+    },
+    {
+      "nadpis": "Koláče na neděli",
+      "text": "Marie pekla v Holicích každou sobotu dva plechy koláčů. Jeden pro domácí a druhý pro toho, kdo zrovna přijde. V roce 1968 jich poslední srpnovou sobotu napekla šest.",
+      "kdo": "syn Josef", "kdy": "2026-12-20", "oKom": ["marie"]
+    }
+  ],
+  "fotky": [
+    {
+      "id": "kovarna-1935", "soubor": "kovarna.jpg", "popis": "Kovárna v Holicích",
+      "lide": [{ "osoba": "frantisek" }, { "jmeno": "neznámý učedník, zemřel ve válce", "zije": false }],
+      "svoleni": { "kdo": "syn Josef", "kdy": "2026-12-20" }
+    }
+  ],
+  "mista": [{ "nazev": "Holice", "tvar": "Holic", "lat": 50.0663, "lon": 15.9859 }],
+  "dalsiZijici": ["Alena Tichá"],
+  "rody": {},
+  "potvrzeno": []
+}

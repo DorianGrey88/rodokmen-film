@@ -1,0 +1,25 @@
+{
+  "_popis": "Prázdná data. Naplní je npm run export z tvého rodokmenu, ručně neupravovat.",
+  "meta": {
+    "title": "",
+    "subtitle": "",
+    "root": "",
+    "stats": {
+      "people": 0,
+      "documented": 0,
+      "probable": 0,
+      "generations": 0,
+      "places": 0,
+      "records": 0,
+      "earliestYear": 0,
+      "latestYear": 0
+    }
+  },
+  "lines": [],
+  "people": [],
+  "places": [],
+  "moves": [],
+  "events": [],
+  "recordImages": {},
+  "familyPhotos": {}
+}

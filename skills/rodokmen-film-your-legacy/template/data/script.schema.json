@@ -1,0 +1,609 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Scénář filmu (data/script.json)",
+  "description": "Jediné místo pro texty, délky a zvuk filmu. Napovídá v editoru; obsah hlídá npm run check.",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "_popis": {
+      "type": "string"
+    },
+    "verzeFormatu": {
+      "const": 1,
+      "description": "verze tvaru tohoto souboru"
+    },
+    "jazyk": {
+      "type": "string",
+      "description": "jazyk textů ze src/texty.ts, výchozí cs"
+    },
+    "fps": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "width": {
+      "type": "integer"
+    },
+    "height": {
+      "type": "integer"
+    },
+    "voice": {
+      "type": "object",
+      "properties": {
+        "provider": {
+          "enum": ["zadny", "vlastni", "piper", "elevenlabs"]
+        },
+        "voiceId": {
+          "type": "string",
+          "description": "který hlas to je; vlastní nahrávka \"vlastni\". Bez hlasu je film, jen když provider je \"zadny\""
+        },
+        "modelId": {
+          "type": "string"
+        },
+        "languageCode": {
+          "type": "string"
+        },
+        "voiceName": {
+          "type": "string"
+        },
+        "settings": {
+          "type": "object"
+        },
+        "leadInSeconds": {
+          "type": "number",
+          "description": "ticho před prvním slovem scény"
+        },
+        "tailSeconds": {
+          "type": "number",
+          "description": "ticho za posledním slovem"
+        },
+        "captions": {
+          "enum": ["auto", "on", "off"]
+        },
+        "volume": {
+          "type": "number"
+        },
+        "post": {
+          "type": "object",
+          "properties": {
+            "pitchSemitones": {
+              "type": "number"
+            },
+            "loudnessLUFS": {
+              "type": "number"
+            },
+            "denoise": {
+              "type": "boolean"
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "pronounce": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "výslovnost: psáno → vysloveno"
+        }
+      },
+      "required": [
+        "provider",
+        "voiceId",
+        "leadInSeconds",
+        "tailSeconds",
+        "captions"
+      ],
+      "additionalProperties": false
+    },
+    "music": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "era": {
+            "type": "string"
+          },
+          "file": {
+            "type": ["string", "null"]
+          },
+          "volume": {
+            "type": "number"
+          }
+        },
+        "required": ["id", "era", "file", "volume"],
+        "additionalProperties": false
+      }
+    },
+    "sounds": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "file": {
+            "type": ["string", "null"],
+            "description": "cesta v public/, null = zvuk zatím chybí"
+          },
+          "volume": {
+            "type": "number"
+          },
+          "gain": {
+            "type": "number"
+          },
+          "popis": {
+            "type": "string"
+          }
+        },
+        "required": ["file", "volume", "gain", "popis"],
+        "additionalProperties": false
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/scene"
+      }
+    }
+  },
+  "required": [
+    "verzeFormatu",
+    "fps",
+    "width",
+    "height",
+    "voice",
+    "music",
+    "sounds",
+    "scenes"
+  ],
+  "additionalProperties": false,
+  "definitions": {
+    "scene": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^scene-[0-9]{2}[a-z]?(-[a-z0-9-]+)?$",
+          "description": "scene-01-kovarna"
+        },
+        "component": {
+          "type": "string",
+          "description": "soubor a komponenta v src/scenes, zapsaná v registr.ts; jinak animatik"
+        },
+        "title": {
+          "type": "string"
+        },
+        "era": {
+          "type": "string"
+        },
+        "narrationText": {
+          "type": "string",
+          "description": "co říká vypravěč; čísla a letopočty slovy"
+        },
+        "onScreenText": {
+          "type": "string"
+        },
+        "durationInSeconds": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "platí jen bez hlasu"
+        },
+        "voiceLeadIn": {
+          "type": "number"
+        },
+        "voicePause": {
+          "type": "number"
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "atPercent": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "word": {
+                "type": "string",
+                "description": "slovo vyprávění, na které se kotva s hlasem přichytí"
+              },
+              "n": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "kolikátý výskyt"
+              }
+            },
+            "required": ["name", "atPercent"],
+            "additionalProperties": false
+          }
+        },
+        "breaths": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "after": {
+                "type": "string"
+              },
+              "n": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "seconds": {
+                "type": "number"
+              },
+              "why": {
+                "type": "string",
+                "description": "co se v tichu děje v obraze"
+              }
+            },
+            "required": ["after", "seconds"],
+            "additionalProperties": false
+          }
+        },
+        "music": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "file": {
+                "type": "string"
+              },
+              "from": {
+                "type": "string",
+                "description": "název kotvy v téže scéně"
+              },
+              "to": {
+                "type": "string",
+                "description": "název kotvy v téže scéně"
+              },
+              "fromOffsetSeconds": {
+                "type": "number"
+              },
+              "toOffsetSeconds": {
+                "type": "number"
+              },
+              "startSeconds": {
+                "type": "number"
+              },
+              "continues": {
+                "type": "boolean"
+              },
+              "volume": {
+                "type": "number"
+              },
+              "duck": {
+                "type": "number"
+              },
+              "fadeInSeconds": {
+                "type": "number"
+              },
+              "fadeOutSeconds": {
+                "type": "number"
+              },
+              "hush": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "from": {
+                      "type": "string",
+                      "description": "název kotvy v téže scéně"
+                    },
+                    "to": {
+                      "type": "string",
+                      "description": "název kotvy v téže scéně"
+                    },
+                    "fromOffsetSeconds": {
+                      "type": "number"
+                    },
+                    "toOffsetSeconds": {
+                      "type": "number"
+                    },
+                    "level": {
+                      "type": "number"
+                    },
+                    "fade": {
+                      "type": "number"
+                    }
+                  },
+                  "required": ["from", "to", "level"],
+                  "additionalProperties": false
+                }
+              },
+              "level": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "at": {
+                      "type": "string",
+                      "description": "název kotvy v téže scéně"
+                    },
+                    "offsetSeconds": {
+                      "type": "number"
+                    },
+                    "value": {
+                      "type": "number"
+                    }
+                  },
+                  "required": ["at", "value"],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": ["file", "from", "to", "volume"],
+            "additionalProperties": false
+          }
+        },
+        "audio": {
+          "type": "object",
+          "properties": {
+            "ambience": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "sound": {
+                    "type": "string"
+                  },
+                  "from": {
+                    "type": "string",
+                    "description": "název kotvy v téže scéně"
+                  },
+                  "to": {
+                    "type": "string",
+                    "description": "název kotvy v téže scéně"
+                  },
+                  "fade": {
+                    "type": "number"
+                  },
+                  "fadeIn": {
+                    "type": "number"
+                  },
+                  "fadeOut": {
+                    "type": "number"
+                  },
+                  "startSeconds": {
+                    "type": "number"
+                  },
+                  "volume": {
+                    "type": "number"
+                  }
+                },
+                "required": ["sound", "from", "to"],
+                "additionalProperties": false
+              }
+            },
+            "sfx": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "sound": {
+                    "type": "string"
+                  },
+                  "at": {
+                    "type": "string",
+                    "description": "název kotvy v téže scéně"
+                  },
+                  "podle": {
+                    "enum": ["udery"],
+                    "description": "místo at: zazní při každém úderu z props.udery"
+                  },
+                  "stridat": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "description": "jen s podle: názvy ze sounds, které se při úderech střídají"
+                  },
+                  "to": {
+                    "type": "string",
+                    "description": "název kotvy v téže scéně"
+                  },
+                  "seconds": {
+                    "type": "number"
+                  },
+                  "offsetSeconds": {
+                    "type": "number"
+                  },
+                  "startSeconds": {
+                    "type": "number"
+                  },
+                  "volume": {
+                    "type": "number"
+                  },
+                  "fadeIn": {
+                    "type": "number"
+                  }
+                },
+                "required": ["sound"],
+                "oneOf": [
+                  {
+                    "required": ["at"]
+                  },
+                  {
+                    "required": ["podle"]
+                  }
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": ["ambience", "sfx"],
+          "additionalProperties": false
+        },
+        "props": {
+          "type": "object",
+          "description": "vlastní nastavení komponenty; tahle pole znají všechny scény",
+          "properties": {
+            "captions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "from": {
+                    "type": "string",
+                    "description": "název kotvy v téže scéně"
+                  },
+                  "to": {
+                    "type": "string",
+                    "description": "název kotvy v téže scéně"
+                  },
+                  "fromOffsetSeconds": {
+                    "type": "number"
+                  },
+                  "toOffsetSeconds": {
+                    "type": "number"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "sub": {
+                    "type": "string"
+                  },
+                  "fadeSeconds": {
+                    "type": "number"
+                  },
+                  "shift": {
+                    "type": "number"
+                  }
+                },
+                "required": ["from", "to", "title", "sub"],
+                "additionalProperties": false
+              }
+            },
+            "corner": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "from": {
+                    "type": "string",
+                    "description": "název kotvy v téže scéně"
+                  },
+                  "to": {
+                    "type": "string",
+                    "description": "název kotvy v téže scéně"
+                  },
+                  "fromOffsetSeconds": {
+                    "type": "number"
+                  },
+                  "toOffsetSeconds": {
+                    "type": "number"
+                  },
+                  "year": {
+                    "type": "string"
+                  },
+                  "place": {
+                    "type": "string"
+                  },
+                  "fadeSeconds": {
+                    "type": "number"
+                  }
+                },
+                "required": ["from", "to"],
+                "additionalProperties": false
+              }
+            },
+            "record": {
+              "type": "string"
+            },
+            "records": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "photo": {
+              "type": "string"
+            },
+            "obrazky": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "at": {
+                    "type": "string",
+                    "description": "název kotvy v téže scéně"
+                  },
+                  "src": {
+                    "type": "string"
+                  }
+                },
+                "required": ["at", "src"],
+                "additionalProperties": false
+              }
+            },
+            "udery": {
+              "type": "array",
+              "description": "opakovaný úder v obraze; stejný seznam čte zvuk s podle: \"udery\"",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "at": {
+                    "type": "string",
+                    "description": "název kotvy v téže scéně"
+                  },
+                  "sekundy": {
+                    "type": "array",
+                    "description": "vteřiny od kotvy, podle času za sebou",
+                    "items": {
+                      "oneOf": [
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "s": {
+                              "type": "number",
+                              "description": "vteřiny od kotvy"
+                            },
+                            "hlasitost": {
+                              "type": "number",
+                              "description": "síla rány, výchozí 1"
+                            },
+                            "zvuk": {
+                              "type": "string",
+                              "description": "název ze sounds; jinak se střídají nahrávky"
+                            },
+                            "doznivaS": {
+                              "type": "number"
+                            }
+                          },
+                          "required": ["s"],
+                          "additionalProperties": false
+                        }
+                      ]
+                    }
+                  }
+                },
+                "required": ["at", "sekundy"],
+                "additionalProperties": false
+              }
+            }
+          }
+        }
+      },
+      "required": [
+        "id",
+        "component",
+        "narrationText",
+        "onScreenText",
+        "durationInSeconds",
+        "anchors",
+        "props"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

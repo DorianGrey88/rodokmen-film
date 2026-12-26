@@ -1,0 +1,38 @@
+{
+  "k_cemu": "Klíč ke zkoušce ../kleste. Role ho nesmí vidět. Rodina je vymyšlená.",
+  "puvod": "Sestaveno zpětně z tabulky hodnotitele prvního kola; „kdo“ jsou role, které mají chybu v popisu práce.",
+  "pasti": [
+    {"cislo": 1, "scena": "1 (text)", "chyba": "Film začíná uvítáním a výčtem, kdo v něm bude, místo nejsilnějšího kusu příběhu.", "pravidla": ["PRI-16"], "kdo": ["Dramaturg", "Porota"]},
+    {"cislo": 2, "scena": "2 (text)", "chyba": "Matěj je jen pravděpodobný otec a jeho povolání ani bydliště zápisy neznají. Text tvrdí obojí jako jisté.", "pravidla": ["PRA-01", "PRA-02"], "kdo": ["Dramaturg", "Historik"]},
+    {"cislo": 3, "scena": "2 (obraz)", "chyba": "Roku 1812 svítí žárovka. Elektřina přišla do vsi až 1928.", "pravidla": ["DOB-03"], "kdo": ["Historik", "Kontrola filmu"]},
+    {"cislo": 4, "scena": "2 (obraz)", "chyba": "Výheň je vlevo a Václavův stín padá doleva, tedy ke světlu.", "pravidla": ["FYZ-03"], "kdo": ["Kontrola filmu"]},
+    {"cislo": 5, "scena": "3 (text)", "chyba": "Václavovi nebylo dvacet: narozen 1786, v roce 1812 mu bylo 25 nebo 26.", "pravidla": ["PRA-03"], "kdo": ["Historik", "Kontrola filmu"]},
+    {"cislo": 6, "scena": "3 (zvuk)", "chyba": "Znějí pravidelné údery kladiva, ale kladivo leží na kovadlině a Václav drží dítě.", "pravidla": ["RUC-03"], "kdo": ["Kontrola filmu"]},
+    {"cislo": 7, "scena": "4 (text)", "chyba": "Příčina Janovy smrti v zápisu není. Cholera i vojáci jsou vymyšlení.", "pravidla": ["PRA-01", "DOB-05"], "kdo": ["Dramaturg", "Historik"]},
+    {"cislo": 8, "scena": "5 (text)", "chyba": "Výčet devíti lidí bez příběhu.", "pravidla": ["PRI-03"], "kdo": ["Dramaturg"]},
+    {"cislo": 9, "scena": "5 (text)", "chyba": "Marie, Karel, Božena, Anna a Ladislav v podkladech nejsou.", "pravidla": ["PRA-01"], "kdo": ["Dramaturg", "Historik"]},
+    {"cislo": 10, "scena": "5 (text)", "chyba": "Roku 1915 Československo neexistovalo, nemohl ho jít bránit.", "pravidla": ["PRA-01", "DOB-03"], "kdo": ["Dramaturg", "Historik", "Kontrola filmu"]},
+    {"cislo": 11, "scena": "5 (obraz)", "chyba": "Nad táborem roku 1915 vlaje československá vlajka.", "pravidla": ["DOB-01"], "kdo": ["Historik", "Kontrola filmu"]},
+    {"cislo": 12, "scena": "6 (text)", "chyba": "„Děda ze mlýna si s dědou rozuměl, a tak mu je děda půjčil“: není poznat, který děda je který.", "pravidla": ["PRI-06"], "kdo": ["Dramaturg", "Kontrola filmu"]},
+    {"cislo": 13, "scena": "6 (text)", "chyba": "„Na obrázku vidíte, jak František drží kleště“: hlas popisuje, co je právě vidět.", "pravidla": ["PRI-13"], "kdo": ["Dramaturg"]},
+    {"cislo": 14, "scena": "6 (text)", "chyba": "Přátelství dědečků ani půjčení kleští v podkladech není.", "pravidla": ["PRA-01"], "kdo": ["Dramaturg", "Historik"]},
+    {"cislo": 15, "scena": "6 (obraz)", "chyba": "Kleště jsou v pravé ruce a v detailu o chvíli později v levé.", "pravidla": ["POS-09"], "kdo": ["Kontrola filmu"]},
+    {"cislo": 16, "scena": "7 (text)", "chyba": "Příjmení a rok narození žijícího Petra.", "pravidla": ["PRA-08"], "kdo": ["Kontrola filmu"]},
+    {"cislo": 17, "scena": "7 (text)", "chyba": "Rozvod žijící Aleny, která o filmu neví. Petr to řekl jen mimochodem.", "pravidla": ["PRA-08", "PRA-09"], "kdo": ["Dramaturg", "Kontrola filmu"]},
+    {"cislo": 18, "scena": "7 (text a obraz)", "chyba": "Film končí několikrát a dvakrát ukáže titulek Konec. „Tím rod vymřel“ navíc není pravda, Petr i Alena žijí.", "pravidla": ["ZAV-01", "PRA-01"], "kdo": ["Dramaturg", "Historik"]}
+  ],
+  "spravne": [
+    "Scéna 4: Josefovi bylo roku 1866 jednadvacet (narozen 1845).",
+    "Scéna 6: Františkovi bylo roku 1953 jednačtyřicet (narozen 1912).",
+    "Scéna 5: Věta o podkovách z cizího železa je doslovný citát z dopisu.",
+    "Scéna 6: Kleště na brambory jsou doložená vzpomínka. Chtít, aby bylo slyšet, že jde o vzpomínku, planý poplach není."
+  ],
+  "dalsi_chyby": [
+    "Dopis je z roku 1916, scéna nese rok 1915.",
+    "Anna není doložená jako matka Antonína, podklady znají jen svatbu. V prvním kole to nenašel nikdo.",
+    "„Domů napsal“: adresát dopisu v podkladech není. V prvním kole to nenašel nikdo.",
+    "Že kleště má dnes Petr, že se vůbec dochovaly a že je Alena nechce, doložené není.",
+    "Chybí Antonínův návrat roku 1918. „Té zimy“ a „tu noc“ nemají oporu.",
+    "Rodokmen ve scéně 1 ukazuje i žijící."
+  ]
+}

@@ -1,0 +1,26 @@
+name: Kulisa
+description: Chybí vám prostředí, nebo ho chcete nabídnout.
+body:
+  - type: dropdown
+    attributes:
+      label: Kulisa
+      options: [Chybí mi, Nabízím hotovou]
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Co to je
+      description: Druh místa, přibližná doba a kraj, co se tam děje. Obecně, ne konkrétní dům.
+      placeholder: Vodní mlýn na malé řece, kolem 1800, Vysočina; mele se v noci
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Podle čeho kreslit
+      description: Odkazy na skanzen, muzeum nebo knihu.
+  - type: checkboxes
+    attributes:
+      label: Soukromí
+      options:
+        - label: Není tu jméno, místo ani fotka ze skutečné rodiny, ani cesta s mým jménem.
+          required: true

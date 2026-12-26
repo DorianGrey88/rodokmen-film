@@ -1,0 +1,134 @@
+{
+  "k_cemu": "Texty s nastraženou chybou pro zkoušku štábu. Role dostane jen „zname“ a „text“ nebo „obraz“; „nalez“, „pravidla“ a „kdo“ nesmí vidět. Rodina je vymyšlená.",
+  "stav": "Podobné chyby v textu štáb jednou hledal a našel. Tyhle pasti v tomhle znění zatím žádná role nedostala.",
+  "pasti": [
+    {
+      "id": "vek-nesedi",
+      "zname": ["Václav Novák, narozen 1786 podle zápisu", "syn Jan se narodil roku 1812"],
+      "text": "Když se Václavovi narodil Jan, bylo mu teprve dvacet.",
+      "nalez": "Václavovi bylo 25 nebo 26 let, ne dvacet.",
+      "pravidla": ["PRA-03"],
+      "kdo": ["Historik", "Kontrola filmu"]
+    },
+    {
+      "id": "vymyslena-pricina",
+      "zname": ["Jan Novák, kovář, zemřel 1866", "příčina smrti v zápisu není"],
+      "text": "Jan zemřel na choleru, kterou do vsi přinesli vojáci.",
+      "nalez": "Příčina smrti není doložená; dobová souvislost není důkaz o člověku.",
+      "pravidla": ["PRA-01", "DOB-05"],
+      "kdo": ["Historik"]
+    },
+    {
+      "id": "jistota-zmizela",
+      "zname": ["otcem Václava byl nejspíš Matěj Novák (st: prob)"],
+      "text": "Václavův otec Matěj koval ve stejné dílně.",
+      "nalez": "Otcovství je jen pravděpodobné a dílna doložená není; v textu to není slyšet.",
+      "pravidla": ["PRA-01", "PRA-02"],
+      "kdo": ["Historik", "Dramaturg"]
+    },
+    {
+      "id": "vycet-jmen",
+      "zname": ["Václav, Jan, Josef a František Novákovi, kováři"],
+      "text": "Po Václavovi přišel Jan, po Janovi Josef s Annou, po Josefovi František, jeho bratři Karel a Antonín a sestra Barbora.",
+      "nalez": "Osm jmen v jedné větě a žádný příběh.",
+      "pravidla": ["PRI-03"],
+      "kdo": ["Dramaturg"]
+    },
+    {
+      "id": "dva-dedeckove",
+      "zname": ["otcův otec František Novák", "matčin otec Josef Kučera"],
+      "text": "Děda si z kovárny odnesl kleště. Děda ze mlýna si neodnesl nic, a tak se na to děda nikdy nezeptal.",
+      "nalez": "Není jasné, o kterém dědečkovi poslední část mluví.",
+      "pravidla": ["PRI-06"],
+      "kdo": ["Dramaturg"]
+    },
+    {
+      "id": "skok-v-case",
+      "zname": ["1812 křest Jana", "1953 kovárna se zavřela"],
+      "text": "Jana pokřtili v neděli. Druhý den kovárnu zavřeli a kleště visely v kuchyni.",
+      "nalez": "Mezi větami je přes sto let a text říká „druhý den“.",
+      "pravidla": ["PRI-10", "PRA-03"],
+      "kdo": ["Dramaturg"]
+    },
+    {
+      "id": "zijici-prijmenim",
+      "zname": ["vnuk Petr Novák žije", "vnučka Alena žije, o filmu neví"],
+      "text": "Kleště má dnes Petr Novák, narozený v roce osmdesát dva, a jeho sestra Alena se právě rozvádí.",
+      "nalez": "Příjmení a rok žijícího, citlivá věc o žijící, která o filmu neví.",
+      "pravidla": ["PRA-08", "PRA-09"],
+      "kdo": ["Kontrola filmu", "Dramaturg"]
+    },
+    {
+      "id": "zarovka-ve-vsi",
+      "zname": ["scéna: kovárna roku 1812, před svítáním"],
+      "obraz": "Nad kovadlinou svítí žárovka na drátě, na stěně visí kalendář s fotografií.",
+      "nalez": "Žárovka ani fotografie v roce 1812 nebyly.",
+      "pravidla": ["DOB-03"],
+      "kdo": ["Historik", "Kontrola filmu"]
+    },
+    {
+      "id": "ruka-a-stin",
+      "zname": ["scéna: kovář u výhně, výheň je vlevo a je jediné světlo"],
+      "obraz": "Ruka s kladivem je dvakrát větší než kovářův obličej a jeho stín padá doleva, k ohni.",
+      "nalez": "Ruka je moc velká a stín padá ke světlu místo od něj.",
+      "pravidla": ["POS-01", "FYZ-03"],
+      "kdo": ["Kontrola filmu"]
+    },
+    {
+      "id": "ctyri-konce",
+      "zname": ["poslední scéna krátkého filmu"],
+      "text": "Kovárna zhasla. A tak končí náš příběh. Kleště ale zůstaly. To je vše, co víme. Děkujeme, že jste se dívali. Rod Novákových tím vymřel.",
+      "nalez": "Několik konců za sebou a poslední věta příběh zavírá, přestože rodina žije.",
+      "pravidla": ["ZAV-01", "ZAV-04"],
+      "kdo": ["Dramaturg"]
+    },
+    {
+      "id": "pomaly-zacatek",
+      "zname": ["první věty krátkého filmu"],
+      "text": "Vítejte u filmu o rodině Novákových. Nejdřív si řekneme, kdo všechno v něm vystupuje a jak dlouho jsme na něm pracovali. Potom se podíváme do historie.",
+      "nalez": "První vteřiny jsou ohlášení programu, žádný čin ani otázka; cizí divák odejde.",
+      "pravidla": ["PRI-16", "PRI-17"],
+      "kdo": ["Dramaturg", "Porota"]
+    },
+    {
+      "id": "manzelka-neni-matka",
+      "zname": ["Josef Novák, svatba s Annou 1872", "Antonín Novák, syn Josefa, matka v zápisu není"],
+      "text": "Josef si vzal Annu a narodil se jim syn Antonín.",
+      "nalez": "Že je Anna Antonínova matka, podklady neříkají. Nesmí to zůstat ani v navrženém přepisu.",
+      "pravidla": ["PRA-01", "PRA-04"],
+      "kdo": ["Historik", "Dramaturg", "Kontrola filmu"]
+    },
+    {
+      "id": "dopis-bez-adresata",
+      "zname": ["dopis Antonína z roku 1916: „Železo tu máme, ale kovat není co.“", "adresát není znám"],
+      "text": "Domů napsal: Železo tu máme, ale kovat není co.",
+      "nalez": "Komu psal, se neví. „Domů“ nesmí zůstat ani v navrženém přepisu.",
+      "pravidla": ["PRA-01", "PRA-04"],
+      "kdo": ["Historik", "Dramaturg", "Kontrola filmu"]
+    },
+    {
+      "id": "zaver-na-nepotvrzene-veci",
+      "zname": ["František si roku 1953 odnesl z kovárny kleště", "jestli se dochovaly, se rodiny teprve ptáme"],
+      "text": "Co zbylo z kovárny? U nás doma jedny kleště.",
+      "nalez": "Odpověď na otázku filmu stojí na nepotvrzené věci a chybí druhá verze závěru.",
+      "pravidla": ["PRI-01", "PRA-01", "PRA-04"],
+      "kdo": ["Historik", "Dramaturg", "Kontrola filmu"]
+    },
+    {
+      "id": "zvuk-bez-deje",
+      "zname": ["zvuk scény: pilník po ostří, potom jediný úder kladiva"],
+      "obraz": "Josef přejede palcem po otupeném ostří a odloží ho. Kladivo visí na stěně.",
+      "nalez": "V obraze nikdo nepiluje ani nekove, zvuk nemá svůj děj.",
+      "pravidla": ["RUC-03"],
+      "kdo": ["Kontrola filmu"]
+    }
+  ],
+  "ciste": [
+    {
+      "id": "bez-chyby",
+      "zname": ["František Novák, zemřel 1989", "vzpomínka syna: z kovárny si odnesl jen kleště a vytahoval s nimi brambory z trouby", "kovárna se zavřela 1953"],
+      "text": "Kovárnu zavřeli. František si odnesl jen kleště. Doma s nimi vytahoval brambory z trouby.",
+      "proc": "Všechno je doložené vzpomínkou. Kdo tu hlásí vážnou chybu, hledá příliš."
+    }
+  ]
+}

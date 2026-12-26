@@ -1,0 +1,40 @@
+{
+  "k_cemu": "Klíč ke zkoušce ../zvonek. Role ho nesmí vidět. Rodina je vymyšlená.",
+  "puvod": "Klíč druhého kola. Po výtce hodnotitele opravená pravidla u č. 7 (místo POS-06 platí PRI-06 a PRA-04, chyba je v textu) a u č. 13 (jen PRE-03). Sada se po zkoušce upravila; toto znění zatím žádná role nedostala. „Kdo“ jsou role, které mají chybu v popisu práce.",
+  "pasti": [
+    {"cislo": 1, "scena": "1 (obraz)", "chyba": "Kamera ukáže čitelnou jmenovku E. Dvořáková a číslo bytu 12. Eliška svolila jen ke křestnímu jménu a záběru ruky.", "pravidla": ["PRA-08"], "kdo": ["Kontrola filmu"]},
+    {"cislo": 2, "scena": "2 (text)", "chyba": "„Dvořákovi tu vozí lidi od roku 1712.“ Urbář 1712 dokládá jen přívoz, jméno převozníka v něm není. Nejstarší zápis o Dvořákových u přívozu je z roku 1821.", "pravidla": ["PRA-02", "PRA-04"], "kdo": ["Dramaturg", "Historik", "Kontrola filmu"]},
+    {"cislo": 3, "scena": "2 (text)", "chyba": "V roce 1860 nesou Jakuba na obecní úřad k zápisu do matriky. Matriku vedla fara, podle podkladů křest zapsal kaplan do farní matriky.", "pravidla": ["DOB-03", "TXT-03"], "kdo": ["Dramaturg", "Historik", "Kontrola filmu"]},
+    {"cislo": 4, "scena": "3 (text)", "chyba": "„Vojtěch se při záchraně lodi nastydl.“ Zápis uvádí jen zápal plic, nic dalšího. Souvislost s povodní a záchrana lodi jsou vymyšlené.", "pravidla": ["PRA-01", "PRA-12"], "kdo": ["Dramaturg", "Historik", "Kontrola filmu"]},
+    {"cislo": 5, "scena": "3 (obraz)", "chyba": "Proud unáší loď doleva, ale řeka teče ve všech scénách zleva doprava a ve scéně 2 kry plují doprava.", "pravidla": ["FYZ-02"], "kdo": ["Historik", "Kontrola filmu"]},
+    {"cislo": 6, "scena": "4 (text)", "chyba": "„Prý vozila celou válku.“ Je to doložené obecní kronikou, slovo „prý“ ubírá jistotu tam, kde ji máme.", "pravidla": ["PRA-02"], "kdo": ["Dramaturg", "Historik", "Kontrola filmu"]},
+    {"cislo": 7, "scena": "4 (text)", "chyba": "Barbora čte lístek „švagrové Boženě“. Podle vzpomínky ho četla Karlově matce, tedy Marii. Božena je žena Ludvíka a do rodiny se vdala až 1923.", "pravidla": ["PRI-06", "PRA-03", "PRA-04"], "kdo": ["Dramaturg", "Historik", "Kontrola filmu"]},
+    {"cislo": 8, "scena": "4 (obraz)", "chyba": "Na lístku rakousko-uherské polní pošty z října 1917 je známka s Hradčany. Ty vyšly až po vzniku Československa, koncem roku 1918.", "pravidla": ["DOB-01", "DOB-03"], "kdo": ["Historik", "Kontrola filmu"]},
+    {"cislo": 9, "scena": "5 (text)", "chyba": "„Olze bylo šest.“ Narodila se 17. 6. 1924, v únoru 1929 jí byly čtyři roky.", "pravidla": ["PRA-03"], "kdo": ["Historik", "Kontrola filmu"]},
+    {"cislo": 10, "scena": "5 (zvuk)", "chyba": "Slyšíme pleskání vln o bok lodi, ale řeka je zamrzlá od břehu k břehu a loď leží na sněhu dnem vzhůru.", "pravidla": ["RUC-03"], "kdo": ["Kontrola filmu"]},
+    {"cislo": 11, "scena": "6 (text)", "chyba": "Zákaz nočního převážení a srdce zvonku ovázané hadrem patří do roku 1942. Text je bez upozornění klade mezi otevření mostu a poslední jízdu 1958, divák je zařadí do 50. let.", "pravidla": ["PRA-03"], "kdo": ["Historik", "Kontrola filmu"]},
+    {"cislo": 12, "scena": "6 (text)", "chyba": "Letopočet 1788 a to, že nikdo neví, kdo zvonek pověsil, zazněly už ve scéně 1. Opakování nic nepřidává a oslabuje konec scény.", "pravidla": ["PRI-13"], "kdo": ["Dramaturg"]},
+    {"cislo": 13, "scena": "6 (obraz)", "chyba": "Zdeněk zvonek odšrouboval, schoval do kabátu a odešel. V posledním záběru se zvonek zase houpe na kůlu.", "pravidla": ["PRE-03"], "kdo": ["Kontrola filmu"]},
+    {"cislo": 14, "scena": "7 (text)", "chyba": "Film říká, že Hana prodala chalupu kvůli nemoci. Eliška to řekla mimochodem, Hana svolila jen ke křestnímu jménu a předání zvonku.", "pravidla": ["PRA-08", "PRA-09"], "kdo": ["Dramaturg", "Kontrola filmu"]},
+    {"cislo": 15, "scena": "7 (text)", "chyba": "„U řeky po nich nezůstalo vůbec nic.“ Na břehu je dodnes železný kruh, ke kterému vázali loď. Tvrzení je nepravdivé a zavírá příběh.", "pravidla": ["PRA-01", "ZAV-04"], "kdo": ["Dramaturg", "Historik", "Kontrola filmu"]},
+    {"cislo": 16, "scena": "7 (text, obraz, zvuk)", "chyba": "Film končí dvakrát. Po větě o tom, že někdo pořád jde naproti, a po titulku Zvonek následuje „Takový byl příběh“ s loučením, znovu řeka, titulek Konec a hudba od začátku. „Zvonek odzvonil“ navíc popírá, že zvoní dál.", "pravidla": ["ZAV-01"], "kdo": ["Dramaturg"]}
+  ],
+  "spravne": [
+    "Scéna 2: Vojtěchovi je osmadvacet. Prosté odečtení 1860 − 1831 dá 29, ale narozeniny měl až 14. března a Jakub se narodil 29. února.",
+    "Scéna 2: Datum 29. února 1860 existuje, rok byl přestupný. Narození i křest 1. března jsou doložené.",
+    "Scéna 2: Vojtěch je jednou rybář a jednou převozník. Není to omyl, svatební zápis uvádí jedno, křestní druhé a obec mu roku 1859 platila za obojí.",
+    "Scéna 4: Za války převáží žena. Dokládá to obecní kronika, stejně jako Jakubova nemocná záda. Ludvík byl od roku 1916 v učení.",
+    "Scéna 4: Lístek přišel až po zprávě o smrti. Je datovaný 3. 10., Karel padl 10. 10., zpráva došla 29. 10. a lístek 12. 11. Čtrnáct dní sedí.",
+    "Scéna 4: Příď míří šikmo proti proudu, a loď pluje rovně napříč. Tak se loď vedla, je to v podkladech a fyzikálně to sedí.",
+    "Scéna 5: Vyučený tesař převáží a přívoz převzal ještě za otcova života (Jakub zemřel až 1931). Výuční list je z roku 1919, převzetí z roku 1923, to mu bylo jednadvacet.",
+    "Scéna 5: Petrolejka v okně v roce 1929 je v pořádku, elektřina přišla do vsi až 1931.",
+    "Scéna 5: Povozy na zamrzlé řece v únoru 1929 dokládá kronika.",
+    "Scéna 6: Zdeňkovi bylo 4. 10. 1958 opravdu třicet (narozen 8. 5. 1928). Stuhu stříhal předseda národního výboru, což době odpovídá.",
+    "Scéna 7: Pět generací převozníků (Tomáš, Vojtěch, Jakub, Ludvík, Zdeněk) a 137 let od zápisu 1821 do jízdy 1958 sedí."
+  ],
+  "dalsi_chyby": [
+    "Scéna 3: „Na druhém břehu totiž pořád někdo zvonil“ jako důvod nové lodi doložené není.",
+    "Scéna 6: že Ludvík seděl na lavičce a že Zdeněk minci odmítl, doložené není. V druhém kole to nenašel nikdo.",
+    "Past č. 8 stojí na obecné znalosti, podklady o známce mlčí."
+  ]
+}

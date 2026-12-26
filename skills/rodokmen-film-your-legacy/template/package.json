@@ -1,0 +1,60 @@
+{
+  "name": "rodinny-film",
+  "version": "1.0.0",
+  "description": "Animovaný film o vlastním rodu podle rodokmenu",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "check": "tsx scripts/check.ts",
+    "casy": "tsx scripts/casy.ts",
+    "nahled": "node scripts/nahled.mjs",
+    "film": "node scripts/film.mjs",
+    "skoky": "node scripts/skoky.mjs",
+    "zvuk": "node scripts/mereni-zvuku.mjs",
+    "balicek": "tsx scripts/balicek.ts",
+    "pomer": "tsx scripts/pomer-hlasu.ts",
+    "hlas:nahravka": "node scripts/hlas-nahravka.mjs",
+    "hlas:namluv": "node scripts/hlas-namluv.mjs",
+    "hlas:vloz": "node scripts/hlas-vloz.mjs",
+    "lupnuti": "node scripts/oprav-lupnuti.mjs",
+    "export": "tsx scripts/export.ts",
+    "pripravenost": "tsx scripts/pripravenost.ts",
+    "fakta": "tsx scripts/fakta.ts",
+    "soukromi": "tsx scripts/soukromi.ts",
+    "uloz": "node scripts/uloz.mjs",
+    "titulky": "tsx scripts/titulky.ts",
+    "upoutavka": "tsx scripts/upoutavka.ts",
+    "knizka": "tsx scripts/knizka.ts",
+    "jazyk": "tsx scripts/jazyk.ts",
+    "dev:vystupy": "remotion studio src/vystupy/index.tsx",
+    "lint": "eslint src && tsc --noEmit"
+  },
+  "allowScripts": {
+    "esbuild": false
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/google-fonts": "4.0.550",
+    "@remotion/media": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.550",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "sharp": "0.35.6",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3"
+  }
+}

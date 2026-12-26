@@ -1,0 +1,30 @@
+# Film je o skutečných lidech: rodinná data, hlas, fotky ani výstupy do gitu nepatří.
+# Limity a popis tvaru scénáře nic osobního neobsahují, ty se hlídat smějí.
+/data/*
+!/data/limity.json
+!/data/script.schema.json
+/docs/
+/film.config.json
+*.local
+*.local.*
+/public/photos/
+/public/animatik/
+/public/voice/
+/voice-raw/
+/nahravky/
+/zalohy/
+
+# klíče
+.env
+.env.*
+
+# výstupy a dočasné soubory
+/out/
+/.docasne/
+*.mp4
+*.wav
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,16 @@
+{
+  "name": "rodokmen-film-your-legacy",
+  "owner": {
+    "name": "DorianGrey88"
+  },
+  "metadata": {
+    "description": "Skill pro Claude Code: animovaný film o vlastním rodu podle rodokmenu."
+  },
+  "plugins": [
+    {
+      "name": "rodokmen-film-your-legacy",
+      "source": "./",
+      "description": "Animovaný film o vlastním rodu podle rodokmenu – průvodce pro lidi, kteří neprogramují (česky, rozpracovaná verze)."
+    }
+  ]
+}

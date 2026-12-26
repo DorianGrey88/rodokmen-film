@@ -1,0 +1,56 @@
+{
+  "_popis": "UKÁZKA vyplněného soukromi.local.json (vymyšlení Novákovi). Skutečný soubor leží v kořeni filmu a do gitu nepatří.",
+  "osoby": {
+    "marie-kralova-1925": {
+      "kdo": "syn Josef",
+      "kdy": "2026-12-20",
+      "poznamka": "smíme říct rok narození a svatbu"
+    }
+  },
+  "zapisy": {},
+  "fotky": {
+    "foto_kovarna_1935": {
+      "kdo": "syn Josef",
+      "kdy": "2026-12-20",
+      "lide": [
+        {
+          "osoba": "jan-novak-1890",
+          "zije": false
+        },
+        {
+          "jmeno": "neznámý učedník, zemřel ve válce",
+          "zije": false
+        }
+      ]
+    },
+    "foto_kovadlina": {
+      "kdo": "Petr",
+      "kdy": "2026-12-20",
+      "lide": [],
+      "poznamka": "bez lidí"
+    }
+  },
+  "texty": [
+    {
+      "text": "Kovář Josef Novák zemřel v roce cholery.",
+      "kdo": "Petr",
+      "kdy": "2026-12-20",
+      "poznamka": "jmenovec, mluví se o předkovi z roku 1791"
+    }
+  ],
+  "vynechat": [
+    "zajimavost:svatba-na-posledni-chvili"
+  ],
+  "zakazano": [
+    "spor o dům"
+  ],
+  "zijiciNavic": [
+    "Alena Tichá"
+  ],
+  "zemreliPotvrzeni": [
+    {
+      "osoba": "anna-bila",
+      "rok": 1962
+    }
+  ]
+}

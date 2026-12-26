@@ -1,0 +1,7 @@
+*.local.md
+.env
+.env.*
+node_modules/
+out/
+*.local/
+media.local/

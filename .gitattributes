@@ -1,0 +1,15 @@
+# Všude konce řádků LF, i na Windows: testy a otisky šablony s nimi počítají.
+* text=auto eol=lf
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.gif binary
+*.pdf binary
+*.mp3 binary
+*.wav binary
+*.m4a binary
+*.ogg binary
+*.flac binary
+*.mp4 binary
+*.webm binary

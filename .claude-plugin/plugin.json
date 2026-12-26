@@ -1,0 +1,11 @@
+{
+  "name": "rodokmen-film-your-legacy",
+  "version": "0.1.0",
+  "description": "Animovaný film o vlastním rodu podle rodokmenu – průvodce pro lidi, kteří neprogramují (česky, rozpracovaná verze).",
+  "author": {
+    "name": "DorianGrey88"
+  },
+  "repository": "https://github.com/DorianGrey88/rodokmen-film-your-legacy",
+  "license": "MIT",
+  "keywords": ["rodokmen", "genealogie", "film", "animace", "remotion", "czech"]
+}
