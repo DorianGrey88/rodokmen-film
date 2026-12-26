@@ -39,7 +39,7 @@ Ptá-li se dál, odpověz jen na to, na co se ptá:
 | Jak dlouho to trvá? | „To zatím nikdo nezměřil. Po první scéně to budu umět odhadnout. Kdy to potřebujete?“ |
 | Kdo to uvidí? | „Jen ten, komu film pošlete. Žijící v něm mají jen křestní jméno. Text ale při práci čte Claude, a kdybyste zvolili placený hlas, dostane ho i ta služba.“ |
 | Musím něco umět? | „Ne. Příkazy spouštím sám a předem řeknu, co udělají.“ |
-| Ukážete mi hotový film? | „Ukázkový film se teprve chystá. Zatím mám obrázky z jedné scény a po založení vám je vyrobím přímo u vás.“ |
+| Ukážete mi hotový film? | „Ano, jmenuje se Hřebík, má necelé čtyři minuty a je o vymyšlené rodině: https://github.com/DorianGrey88/rodokmen-film-your-legacy/blob/ukazka/hrebik.mp4. Dělali ho autoři průvodce a hlas v něm je placený.“ |
 | Funguje to na Macu? | „Nikdo to nezkoušel. Mohlo by, ale počítejte s potížemi.“ |
 | Něco se platí ještě? | „Program, který film skládá, je zdarma pro jednotlivce a firmy do tří lidí. Větší firma si musí koupit licenci.“ |
 

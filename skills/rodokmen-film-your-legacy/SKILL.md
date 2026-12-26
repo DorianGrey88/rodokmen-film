@@ -102,7 +102,7 @@ Otevírej je, až když na ně dojde, ne předem.
 | hlas | vlastní nahrávka (časy slov jsou odhad) a ElevenLabs mají nástroj; zkoušeno jen na umělém hlasu a falešném serveru, na živém člověku a skutečné službě ne; čištění šumu, přepis řeči a hlas z počítače chybí | říct předem, začít jednou scénou nebo ukázkou, dát ji poslechnout; bez hlasu titulky; `hlas.md` |
 | hudba a ruchy | v šabloně žádné | seznam ke stažení po souhlasu, `hudba-a-zvuky.md` |
 | kulisy | hotová je kovárna | příběh kolem ní, nebo jedna nová kulisa podle receptu |
-| ukázkový film | chystá se | ukaž obrázek `reference/ukazka-kovarna.jpg` |
+| ukázkový film | hotový: Hřebík, 3:43, v repozitáři ve větvi `ukazka`; většina jeho kulis v šabloně není | dej odkaz z `uvitani.md`; nejde-li otevřít, ukaž `reference/ukazka-kovarna.jpg` |
 | GEDCOM, rozhovor místo rodokmenu | vyzkoušeno na vymyšlených datech, na skutečném stromu ne | zkontrolovat s uživatelem tři lidi |
 | upoutávka, titulky, knížka, slovenština a angličtina | vyzkoušeno na jedné scéně | říct předem; stav je ve `vystupy.md` |
 | změna směru | postup napsaný, skutečný film podle něj nikdo nezměnil | říct předem, před změnou uložit verzi |

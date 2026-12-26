@@ -13,6 +13,10 @@ Každý soubor tu musí mít řádek:
 | Soubor | Co to je a autor | Licence |
 |---|---|---|
 | `ukazka-kovarna.jpg` | snímek zkušební scény z tohoto repozitáře, vymyšlená postava, nakresleno v kódu | MIT |
+| `hrebik.jpg` | snímek z ukázkového filmu Hřebík, vymyšlené postavy, nakresleno v kódu | MIT |
+
+## Ukázkový film
+Video je ve větvi `ukazka`. Zdroje hudby, ruchů a hlasu jsou vypsané tam v `README.md`.
 
 ## Hudba a zvuky ve vašem filmu
 Co si stáhnete do svého filmu, má licenci podle svého zdroje. Zapisuje se do `public/music/ZDROJE.md` a `public/sfx/ZDROJE.md`

@@ -1,6 +1,6 @@
 # Co hlídat
 
-153 pravidel. Vznikla při práci na skutečném rodinném filmu a na jedné vzorové scéně: z připomínek diváka a zadavatele, z nálezů kontroly a z posudků poroty AI kritiků.
+154 pravidel. Vznikla při práci na skutečném rodinném filmu a na jedné vzorové scéně: z připomínek diváka a zadavatele, z nálezů kontroly a z posudků poroty AI kritiků.
 Většina vznikla tak, že se chyba opravdu stala. Příklady jsou obecné nebo z vymyšlené rodiny Novákových. Citlivá témata jsou obecný seznam toho, na co se ptát, ne popis konkrétní rodiny.
 
 ## Jak s tím pracovat
@@ -19,8 +19,8 @@ Oblasti: PRI = příběh, TXT = text, PRA = pravda a soukromí, HLA = hlas, STY 
 |---|---|
 | Producent | PRI-21, PRA-06, PRA-07, PRA-08, PRA-09, PRA-10, HLA-01, HLA-02, HLA-07, HLA-08, HLA-09, STY-02, STY-14, POS-06, TEM-08, TEM-09, HUD-01, HUD-02, HUD-08, SPO-01, SPO-02, SPO-03, SPO-04, SPO-05, SPO-06, SPO-07, SPO-08, SPO-09, SPO-10, SPO-11, SPO-12, SPO-13, SPO-14, SPO-15, SPO-16 |
 | Historik | PRI-07, PRI-09, TXT-03, TXT-10, PRA-01, PRA-02, PRA-03, PRA-04, PRA-05, PRA-06, PRA-11, PRA-12, FYZ-02, DOB-01, DOB-02, DOB-03, DOB-04, DOB-05, RUC-04, ZAV-02 |
-| Scenárista | PRI-01, PRI-02, PRI-03, PRI-04, PRI-05, PRI-06, PRI-07, PRI-08, PRI-09, PRI-10, PRI-11, PRI-12, PRI-13, PRI-14, PRI-15, PRI-16, PRI-17, PRI-18, PRI-19, PRI-20, PRI-21, TXT-01, TXT-02, TXT-03, TXT-04, TXT-05, TXT-06, TXT-07, TXT-08, TXT-09, TXT-10, PRA-01, PRA-02, PRA-03, PRA-04, PRA-05, PRA-10, PRA-12, STY-15, DOB-04, DOB-05, TEM-01, TEM-04, RUC-03, ZAV-01, ZAV-04 |
-| Dramaturg | PRI-01, PRI-02, PRI-03, PRI-04, PRI-05, PRI-06, PRI-07, PRI-08, PRI-09, PRI-10, PRI-11, PRI-12, PRI-13, PRI-14, PRI-15, PRI-16, PRI-17, PRI-18, PRI-19, PRI-20, PRI-21, TXT-01, TXT-02, TXT-03, TXT-04, TXT-05, TXT-06, TXT-07, TXT-08, TXT-09, TXT-10, PRA-01, PRA-02, PRA-04, PRA-05, PRA-09, PRA-10, PRA-12, DOB-04, DOB-05, TEM-01, TEM-04, TEM-06, TEM-09, ZAV-01, ZAV-04, SPO-06 |
+| Scenárista | PRI-01, PRI-02, PRI-03, PRI-04, PRI-05, PRI-06, PRI-07, PRI-08, PRI-09, PRI-10, PRI-11, PRI-12, PRI-13, PRI-14, PRI-15, PRI-16, PRI-17, PRI-18, PRI-19, PRI-20, PRI-21, TXT-01, TXT-02, TXT-03, TXT-04, TXT-05, TXT-06, TXT-07, TXT-08, TXT-09, TXT-10, TXT-11, PRA-01, PRA-02, PRA-03, PRA-04, PRA-05, PRA-10, PRA-12, STY-15, DOB-04, DOB-05, TEM-01, TEM-04, RUC-03, ZAV-01, ZAV-04 |
+| Dramaturg | PRI-01, PRI-02, PRI-03, PRI-04, PRI-05, PRI-06, PRI-07, PRI-08, PRI-09, PRI-10, PRI-11, PRI-12, PRI-13, PRI-14, PRI-15, PRI-16, PRI-17, PRI-18, PRI-19, PRI-20, PRI-21, TXT-01, TXT-02, TXT-03, TXT-04, TXT-05, TXT-06, TXT-07, TXT-08, TXT-09, TXT-10, TXT-11, PRA-01, PRA-02, PRA-04, PRA-05, PRA-09, PRA-10, PRA-12, DOB-04, DOB-05, TEM-01, TEM-04, TEM-06, TEM-09, ZAV-01, ZAV-04, SPO-06 |
 | Režisér a výtvarník | PRI-02, PRI-10, PRI-11, PRI-15, PRI-20, PRA-05, PRA-11, STY-01, STY-02, STY-03, STY-04, STY-05, STY-06, STY-07, STY-08, STY-09, STY-10, STY-11, STY-14, STY-15, STY-16, STY-17, POS-05, POS-06, POS-09, POS-10, FYZ-03, FYZ-04, FYZ-05, FYZ-07, FYZ-08, DOB-02, KAM-01, KAM-04, PRE-02, PRE-04, PRE-06, PRE-07, TEM-02, TEM-03, TEM-04, TEM-05, TEM-08, TEM-10, HUD-07, RUC-03, TIT-01, TIT-02, TIT-04, TIT-05, ZAV-01, ZAV-02, ZAV-03, SPO-08 |
 | Animátor | STY-03, STY-04, STY-07, STY-11, STY-12, STY-13, STY-16, STY-17, POS-01, POS-02, POS-03, POS-04, POS-05, POS-07, POS-08, POS-09, POS-10, FYZ-01, FYZ-02, FYZ-06, FYZ-07, FYZ-08, KAM-01, KAM-02, KAM-03, PRE-01, PRE-02, PRE-03, PRE-05, TEM-05, TEM-06, TEM-07, TEM-10, TIT-03, TIT-04, SPO-09, SPO-12 |
 | Zvukař | TXT-05, HLA-01, HLA-02, HLA-03, HLA-04, HLA-05, HLA-06, HLA-07, HLA-08, DOB-04, TEM-01, TEM-02, HUD-01, HUD-02, HUD-03, HUD-04, HUD-05, HUD-06, HUD-07, HUD-08, RUC-01, RUC-02, RUC-03, RUC-04, RUC-05, RUC-06, RUC-07 |
@@ -252,6 +252,13 @@ Producent je uživateli předloží jako otázku a odpověď zapíše do `STAV.m
 - **Jak poznat:** V každé scéně podtrhni aspoň jeden konkrétní dobový detail. Žádný = nález.
 - **Jak opravit:** Nahraď obecné slovo konkrétním. Vymyšlený dialog drž zjevně jako vyprávění, ne jako citát.
 - **Hlídá:** Historik, Scenárista, Dramaturg
+
+### TXT-11 Vypráví člověk a začíná se v konkrétní chvíli · tvrdé
+- **Co hlídat:** Příběh vede vypravěč, ne mluvící předmět, zvíře ani dům, pokud si to uživatel sám nepřeje. První věty řeknou rok, místo, člověka a co právě dělá. Věty na sebe navazují.
+- **Proč:** Mluvící věc působí jako trik a řada úseků bez spojek nezní jako vyprávění; ani dobrý hlas ji plynule nepřečte.
+- **Jak poznat:** Přečti první půlminutu nahlas. Neví-li posluchač kdy, kde a o kom, nebo slyší tři úsečné věty po sobě, je to nález.
+- **Jak opravit:** Začni „Píše se rok…“ nebo jinou konkrétní chvílí a úseky spoj podle děje: a tak, jenže, až, mezitím.
+- **Hlídá:** Scenárista, Dramaturg
 
 ## PRA – Pravda a soukromí
 

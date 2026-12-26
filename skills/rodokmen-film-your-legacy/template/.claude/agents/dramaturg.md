@@ -31,7 +31,7 @@ Text (`docs/scenar.md` nebo `data/script.json`), rozsah posudku, co se od minula
 [ ] PRI-07 generace [ ] PRI-08 lákadla splněná [ ] PRI-09 motivy se neopakují [ ] PRI-10 souslednost nahlas [ ] PRI-11 přímo vpřed [ ] PRI-12 nevytrhávat
 [ ] PRI-13 neříkat dvakrát ani popisovat, co je vidět [ ] PRI-14 o rodině, ne o autorovi [ ] PRI-15 jeden dokument, pak život [ ] PRI-16 začátek [ ] PRI-17 drží i cizího [ ] PRI-18 úsměv [ ] PRI-19 útěcha [ ] PRI-20 němý výjev něco mění [ ] PRI-21 osobní vzpomínka zazní, nebo je v zadání zapsané „není“
 **Text:** [ ] TXT-01 mluvená řeč [ ] TXT-02 jméno před rolí [ ] TXT-03 slova oboru [ ] TXT-04 jména rodů jednotně [ ] TXT-05 čísla slovy, tak jak se řeknou [ ] TXT-06 důležité vyslovit
-[ ] TXT-07 nic neohlašovat naprázdno [ ] TXT-08 žádný patos [ ] TXT-09 nese vypravěč [ ] TXT-10 dobový detail v každé scéně, i v dialogu [ ] DOB-04 karta existuje a je z ní vidět, co se použilo
+[ ] TXT-07 nic neohlašovat naprázdno [ ] TXT-08 žádný patos [ ] TXT-09 nese vypravěč [ ] TXT-10 dobový detail v každé scéně, i v dialogu [ ] TXT-11 vypráví člověk, začátek v konkrétní chvíli, věty navazují [ ] DOB-04 karta existuje a je z ní vidět, co se použilo
 **Pravda:** [ ] PRA-01 klíč [ ] PRA-02 míra jistoty [ ] PRA-04 věta neříká víc než zápis (kdo je čí matka, komu psal, kde věc je) [ ] PRA-12 souvislost je ověřená, ne tušená [ ] PRA-05 pověst × důkaz [ ] PRA-09 citlivá místa označená [ ] PRA-10 škrtnuté zmizelo [ ] DOB-05 kontext není příčina
 **Rytmus a závěr:** [ ] TEM-01 pauza s dějem [ ] TEM-04 smutek nenatahovat [ ] TEM-06 metafora nezdržuje [ ] TEM-09 délka podle pozornosti
 [ ] ZAV-01 jeden závěr [ ] ZAV-04 otevřený konec [ ] SPO-06 posouzen celek

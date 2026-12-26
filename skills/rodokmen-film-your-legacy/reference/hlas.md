@@ -89,9 +89,13 @@ Do `STAV.md` zapiš „hlas odložen“ a kdo má jednou číst; fáze 6 se pře
 1. **Text schválený** dramaturgem i uživatelem (HLA-07). Ať ho uživatel přečte nahlas: kde se zadrhne on, zadrhne se i posluchač.
 2. **Výslovnost.** Vypiš jména, vsi, cizí slova a letopočty a zeptej se, jak se říkají. Výjimky patří do `voice.pronounce` („psáno“: „vysloveno“) (HLA-06).
 3. **Vzorek** 20–30 s, u placeného hlasu 2–4 varianty označené čísly. Vybírá uživatel na sluchátkách i na televizi (HLA-01). Claude neslyší.
+   Vzorek ať je souvislý kus vyprávění, ne háček z úsečných vět. Když hlas „neplyne“, zkontroluj nejdřív text (TXT-11) a tempo: zpomalený hlas se trhá. Teprve potom měň hlas.
+   Jaký hlas hledat, řekne uživatel vlastními slovy („pohádkový“, „jako dědeček“). Z knihovny vyber 6–8 hlasů popsaných jako vypravěč, všem dej stejný text
+   a porovnej pauzy uprostřed vět a rozsah výšky hlasu: živá melodie s krátkými pauzami působí jako vyprávění, plochá jako čtení. Měření jen zúží výběr, rozhoduje ucho.
 4. **Placená služba:** `npm run hlas:namluv -- <scéna>` vypíše počet znaků a zkontroluje soukromí textu. Potom cena, výslovné ano a teprve pak `--ano`.
    Dáváš-li text službě jinak než tímhle nástrojem, spusť předtím sám `npm run soukromi -- --pred hlas`; kód jiný než 0 = nic neodesílat.
-5. **Vložit.** Hlasitost a ticho mezi slovy změří nástroj sám (HLA-05). Šum neumí odstranit, pomůže jen lepší nahrávka (HLA-04).
+5. **Vložit.** Hlasitost a ticho mezi slovy změří nástroj sám (HLA-05). Zkontroluj i poslední půlvteřinu: služba, která zná i další text, tam občas nechá začátek
+   cizí věty a ten lupne zrovna do ticha. Šum neumí odstranit, pomůže jen lepší nahrávka (HLA-04).
 6. `npm run check` a `npm run casy -- <číslo>`: sedí kotvy? Potom poslech uživatele.
 
 ## Nahrávka, ke které už časy slov máš

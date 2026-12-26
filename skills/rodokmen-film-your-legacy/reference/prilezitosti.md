@@ -133,7 +133,7 @@ Porota i kontrola pracují jako obvykle, ale výtky předávej jemně a najednou
 | **Komu** | těm, kdo v něm žijí, žili, nebo ho prodávají |
 | **Délka** | 3–5 minut |
 | **Otázka** | Kdo všechno tu zavíral dveře před námi? |
-| **Stavba** | jedno místo, kamera se nestěhuje, mění se lidé, světlo a věci; vypravěčem smí být dům |
+| **Stavba** | jedno místo, kamera se nestěhuje, mění se lidé, světlo a věci; vypráví člověk, ne dům (ledaže si to uživatel přeje) |
 | **Háček** | stopa, kterou v domě každý zná (schod, zazděné dveře, vrypy na futrech) a otázka, po kom je |
 | **Konec** | dnešní světlo v tomtéž okně, místo pro další |
 | **Hudba** | jeden motiv, pokaždé v jiném nástroji |

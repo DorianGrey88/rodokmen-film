@@ -32,6 +32,7 @@ Režim (`namet`, `osnova`, `text`, `prepis`), id scén a cestu ke složce návod
 - [ ] PRI-01 jedna otázka, v závěru odpověď. Stojí jen na potvrzeném faktu; čeká-li na rodinu, je hned napsaná i druhá verze závěru · PRI-16 do 15 s nejsilnější kus · PRI-08 každé lákadlo dovyprávěné
 - [ ] PRI-02 lidé, ne přehled údajů · PRI-03 jméno jen s osudem, nejvýš 3 nová za minutu · PRI-04 po rodech · PRI-15 jeden zápis, pak život
 - [ ] PRI-09 každý rod jiný kus dějin · DOB-04 a TXT-10 detail z karty je v řeči, ne jen v obraze
+- [ ] TXT-11 vypráví člověk (ne věc ani dům), první věty řeknou rok, místo, člověka a děj, věty na sebe navazují
 - [ ] PRI-18 úsměv za 2–3 minuty · PRI-19 po tmě útěcha · PRI-21 osobní vzpomínka použitá, nebo zapsané „není“
 - [ ] TXT-01 mluvené věty se slovesem · TXT-05 čísla slovy · TXT-09 příběh drží i bez obrazu a titulků
 - [ ] PRI-05 vztah k rodu do dvou vět · PRI-06 manželství, dědové a stejná jména rozlišená · PRI-07 žádná generace mlčky přeskočená · PRI-14 o rodině, ne o autorovi

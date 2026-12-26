@@ -70,8 +70,11 @@ Celý film otevřou 3–4 záblesky osudů, každý z jiného rodu, nejvýš dv�
 Lákadlo ukáže následek a zamlčí příčinu. Nikdy nelže a nic neslibuje naprázdno. Veď tabulku lákadlo → scéna → věta, která ho splní (PRI-08).
 
 ## 5. Vyprávění
-**Kdo mluví**: my (rodina), já (jen skutečná vlastní vzpomínka), nezúčastněný vypravěč, nebo věc či dům. Zvol jednou a drž.
-Vyprávějící předmět dává nadhled a humor, ale nesmí vědět víc než prameny, leda jako přiznaná hra.
+**Kdo mluví**: my (rodina), já (jen skutečná vlastní vzpomínka), nebo nezúčastněný vypravěč. Zvol jednou a drž.
+Bez přání uživatele je to **nezúčastněný vypravěč**. Mluvící věc nebo dům sám nenavrhuj: odvádí od lidí a snadno působí jako trik. Předmět smí příběhem procházet, ale vypráví o něm člověk.
+
+**Usaď diváka do příběhu hned** (TXT-11): kdy, kde, kdo a co právě dělá, potom zádrhel. „Píše se rok tisíc sedm set osmdesát šest. Nad Holicemi leží mlha a v kovárně se svítí ještě dlouho po setmění.“
+Věty na sebe navazují (a tak, jenže, mezitím, až), aby šly číst jedním dechem. Úsečná věta je koření, ne styl celého textu.
 
 **Jak mluví** (TXT-01):
 - Krátká věta, sloveso, jeden nový fakt. Po delší větě krátká.

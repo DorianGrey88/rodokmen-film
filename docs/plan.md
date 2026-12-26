@@ -103,7 +103,8 @@ Jako první je potřeba sehnat čistý úder na kovadlinu.
 - Scénář a titulky se kontrolují znovu před namluvením a před renderem.
 
 ## 9. Ukázkový film: „Hřebík“
-Vymyšlená rodina Novákových z ukázky skillu `rodokmen`, odhadem 3:50. Vypráví stará kovadlina o snubním prstenu z podkováku.
+Vymyšlená rodina Novákových z ukázky skillu `rodokmen`, odhadem 3:50. Nezúčastněný vypravěč sleduje snubní prsten z podkováku od roku 1786 (mluvící kovadlina zavržena).
+**Stav 26. 12. 2026: hotovo a schváleno**, 3:43, video je ve větvi `ukazka`.
 Prsten je přiznaný doplněk, ne údaj z dat. Film i titulky řeknou, že rodina je vymyšlená.
 Nové kulisy pro ukázku: kovadlina s prstenem, stránka matriky, dvůr, plechovka s knoflíky.
 

@@ -5,9 +5,13 @@ ale člověk, který ještě za tmy rozdělává oheň. Film je česky, s malova
 
 ![Kovář u výhně, obrázek ze zkušební scény o vymyšlených Novákových](skills/rodokmen-film-your-legacy/reference/ukazka-kovarna.jpg)
 
+**Podívejte se, co z toho může být:** [Hřebík](https://github.com/DorianGrey88/rodokmen-film-your-legacy/blob/ukazka/hrebik.mp4), krátký film o vymyšlených Novákových, 3 minuty 43 sekund, se zvukem. Kdyby se nepřehrál, stáhněte si ho tlačítkem „Download raw file“.
+
+[![Václav a Kateřina s prstenem z podkováku, snímek z filmu Hřebík](docs/hrebik.jpg)](https://github.com/DorianGrey88/rodokmen-film-your-legacy/blob/ukazka/hrebik.mp4)
+
 Nemusíte umět programovat, kreslit ani stříhat. Vy vyprávíte, rozhodujete a schvalujete. Průvodce vás vede krok za krokem.
 
-> **Rozpracovaná verze 0.1.0.** Celý film podle ní zatím nikdo nevyrobil. Chybí hudba a většina kulis, vložení hlasu jsme na živém člověku ještě nezkoušeli.
+> **Rozpracovaná verze 0.1.0.** Krátký ukázkový film podle ní vyrobili její autoři, nikdo cizí ji ještě nezkoušel. V šabloně chybí hudba a většina kulis, vložení hlasu jsme na živém člověku ještě nezkoušeli.
 > Co je hotové, najdete v tabulce [Co umí a co ne](#co-umí-a-co-ne). Chcete-li hotový film hned, počkejte na další verzi.
 
 ## Od instalace k první minutě
@@ -84,7 +88,7 @@ Claude uloží dosavadní verzi, řekne, co to znamená, a pak se vrátí tam, k
 | kontrola | hledá chyby dřív, než je uvidí rodina |
 | porota | film kriticky ohodnotí, jako by ho viděla poprvé |
 
-Štáb se řídí 153 pravidly. Většina vznikla při práci na skutečném rodinném filmu, z chyb, které jsme udělali za vás.
+Štáb se řídí 154 pravidly. Většina vznikla při práci na skutečném rodinném filmu, z chyb, které jsme udělali za vás.
 Každé kontrolovatelné pravidlo hlídá i někdo jiný než ten, kdo věc vytvořil. **Zkoušku na nastražených chybách máme za sebou dvakrát, na vymyšleném textu:** každou chybu našla aspoň jedna role, do svých návrhů ale štáb přidával drobnosti bez opory. Hodnotili to agenti, ne lidé. Pravidla jsme potom ještě zpřísnili a po poslední úpravě znovu nezkoušeli. Chyby ve skutečném obraze jsme nezkoušeli. Podrobnosti jsou v `tests/README.md`.
 Je to pořád umělá inteligence: zvuk neslyší a živého diváka nenahradí.
 
@@ -118,7 +122,7 @@ zapíše ho do souboru `STAV.md` a podle něj strop hlídá.
 | Hudba a zvuky | film je umí, soubory si vyberete sami |
 | Upoutávka na výšku, titulky pro nedoslýchavé, knížka v PDF | vyzkoušené na jedné scéně; ne na telefonu, na televizi ani v tiskárně |
 | Slovenská a anglická verze | složená z jedné scény bez hlasu, rodilý mluvčí ji nečetl |
-| Ukázkový film | chystá se |
+| Ukázkový film | hotový, [Hřebík](https://github.com/DorianGrey88/rodokmen-film-your-legacy/blob/ukazka/hrebik.mp4), 7 scén s placeným hlasem a hudbou; dělali ho autoři průvodce a většina jeho kulis v šabloně zatím není |
 
 Neumí a umět nebude: napodobit hlas zemřelého, rozhýbat skutečnou fotku, domýšlet si fakta.
 
