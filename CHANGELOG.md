@@ -22,6 +22,7 @@ První verze, zatím nevydaná. Slouží ke zkoušení, krátký ukázkový film
 **Výroba**
 - Ochrana žijících a nedávno zemřelých vynucená skriptem: při nálezu se data nenačtou a film se nevyrenderuje. Kontakty z poznámek stromu se nepřevezmou, titulky se před zápisem kontrolují celé.
 - Výřez zápisu o úmrtí smí do filmu bez souhlasu až po 75 letech, stejně jako knihy úmrtí do archivu (dřív po 30). Karty z Arolsenu a skeny z holocaust.cz jen jako přepis se zdrojem.
+- Cesta pro toho, kdo rodokmen teprve chce: instalace, co v něm říct, kdy se vrátit k filmu. Volba jedna scéna / krátký film / celá kronika hned v uvítání.
 - Šablona filmu v Remotionu: kotvy na slova, pauzy, míchání hudby, kamera, tváře, ruce, předměty, titulky.
 - 38 obecných postav podle řemesla a doby a první kulisa, kovárna, s ukázkovou scénou.
 - Náhledy, hrubý střih z obrázků, render po kusech, kontrola scénáře, měření obrazu a zvuku, balíček podkladů pro porotu.

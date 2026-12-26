@@ -206,7 +206,7 @@ const kontrolaRodokmenu = (r) => {
   const site = path.join(r, "web/src/data/site.json");
   if (!fs.existsSync(site))
     potize.push(
-      "Rodokmen nemá webový export. Ve skillu rodokmen spusť ve složce web: npm run data.",
+      "Rodokmen nemá webový export. Otevřete složku rodokmenu v Claude Code a napište: Obnov data pro web, chci z nich film. (Příkaz: ve složce web npm run data.)",
     );
   else {
     const s = json(site);
@@ -228,7 +228,7 @@ const kontrolaRodokmenu = (r) => {
       fs.statSync(site).mtimeMs + 1000
     )
       potize.push(
-        "Webový export rodokmenu je starší než jeho data. Ve skillu rodokmen spusť ve složce web: npm run data.",
+        "Webový export rodokmenu je starší než jeho data. Otevřete složku rodokmenu v Claude Code a napište: Obnov data pro web, chci z nich film. (Příkaz: ve složce web npm run data.)",
       );
   }
   return verze;

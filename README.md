@@ -8,7 +8,11 @@ Je určený pro lidi, kteří nikdy nedělali film ani neprogramují. Technickou
 
 **Navazuje na skill [rodokmen](https://github.com/sarsonj/rodokmen-skill) od Jindřicha Šaršona a bez jeho skvělé práce by nevznikl.**
 Rodokmen vám pomůže předky najít v matrikách a poskládat jejich příběh. My jsme potom hledali cestu, jak to všechno nejlépe podat rodině,
-aby to zaujalo i toho, kdo by tabulku jmen nikdy neotevřel. Vyšel z toho film a tenhle průvodce, jak si vyrobit vlastní.
+aby to zaujalo i toho, kdo by tabulku jmen nikdy neotevřel. Vyšel z toho **animovaný film na 22 minut** a tenhle průvodce, jak si vyrobit vlastní.
+
+K tomu, co se našlo v matrikách, jsme pro film dohledávali i **dobový kontext**: jak se tehdy žilo a pracovalo, co se jedlo, čím se svítilo a co se kolem lidí dělo.
+Stejně to dělá i skill. U každé scény hledá, jak vypadal tehdejší den, a rozlišuje, co o předcích víme, jak se tehdy obecně žilo a co si jen představujeme.
+Ten film je soukromý a zůstává v rodině, tady proto ukazujeme jiný, o rodině vymyšlené.
 
 **Autor a správce:** DorianGrey88 ([GitHub](https://github.com/DorianGrey88))
 
@@ -54,6 +58,27 @@ přes sedm scén až do dneška. Má 3 minuty 43 sekund, hudbu a skutečné ruch
 ## S jakými modely to vzniklo
 - **Stav k 26. 12. 2026 (verze 0.1.0):** skill i ukázkový film vznikly v Claude Code s modelem **Claude Opus 5.6**, včetně pomocníků, kteří kreslí a kontrolují.
 - **Používejte Claude Opus 5.6.** S jiným modelem jsme skill nezkoušeli.
+
+## Jak dlouhý film
+Rozhodnout se můžete hned, nebo až cestou. Začátek je vždycky stejný, jedna scéna.
+
+| | Co to je | Co k tomu potřebujete |
+|---|---|---|
+| **Jedna scéna** | asi minuta o jednom člověku | jednu příhodu, která se opravdu stala |
+| **Krátký film** | 3 až 5 minut, jeden příběh | dvě až čtyři příhody z jedné rodiny; z rodokmenu čtyři |
+| **Celá kronika** | 20 minut i víc, několik rodů a doba kolem nich | rodokmen, kolem dvanácti příběhů a hodně trpělivosti |
+
+Krátký film podle skillu vznikl zatím jeden, náš ukázkový. Celou kroniku jsme vyrobili ještě předtím, než byl průvodce hotový, a podle něj ji zatím nikdo nezopakoval.
+
+## Nemáte ještě rodokmen?
+Na scénu nebo krátký film ho mít nemusíte, stačí fotky a vzpomínky. Na celou kroniku ho doporučujeme. Je to práce na několik večerů a podle jeho autora
+na ni tarif Pro nejspíš nestačí, počítejte aspoň s nejnižším tarifem Max.
+1. Nainstalujte si skill [rodokmen](https://github.com/sarsonj/rodokmen-skill#instalace). Stačí napsat Claudovi: „Nainstaluj mi plugin rodokmen z https://github.com/sarsonj/rodokmen-skill“ a restartovat ho.
+2. Napište „Chci udělat rodokmen své rodiny“ a přidejte: „Chci z toho potom film, zapisuj i příběhy, zajímavosti a výřezy zápisů.“
+3. Se čtyřmi generacemi (tři doložené matrikou) a čtyřmi příběhy jde začít krátkým filmem. Na celou kroniku počítejte se šesti generacemi, třemi rody a asi dvanácti příběhy.
+4. Potom nainstalujte tohohle průvodce (níže), otevřete v Claude Code novou konverzaci v prázdné složce a napište: „Rodokmen je hotový, chci z něj film“, a kde rodokmen leží.
+
+Nevíte, čím začít? Nainstalujte rovnou tohohle průvodce a zeptejte se ho. Poradí vám a k rodokmenu vás dovede. **Žije-li někdo, kdo pamatuje, začněte u něj**, matriky počkají.
 
 ## Instalace
 

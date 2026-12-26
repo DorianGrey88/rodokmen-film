@@ -33,7 +33,8 @@ Agenti tu cestu neznají: **každému ji v zadání napiš celou**.
 1. **Je tu `film.config.json`?** Jsi ve filmu. Přečti `STAV.md`, potom `docs/zadani.md`. Nic dalšího zatím nečti.
 2. Je `SKILL_DIR/VERZE` novější než `verze` v `.sablona/otisky.json`? Mezi scénami nabídni aktualizaci (`instalace.md`).
 3. Dvěma větami řekni, kde jste skončili, a navrhni další krok.
-4. **Není tu?** Zeptej se, jestli film už někde je. Když ne: **první spuštění podle `uvitani.md`**. Nejdřív přivítej, potom se ptej, nakonec instaluj.
+4. **Je tu jen `rodina.json`?** Podklady jsou rozdělané a film ještě není: ověř cíl jednou větou a pokračuj podle `bez-rodokmenu.md`.
+5. **Není tu nic?** Zeptej se, jestli film už někde je. Když ne: **první spuštění podle `uvitani.md`**. Nejdřív přivítej, potom se ptej, nakonec instaluj.
 
 ## Kdykoli
 | Uživatel řekne | Udělej |
@@ -50,7 +51,7 @@ seznam staré → nové. **Nikdy se nesvěřuje:** námět, vzorová scéna, nov
 
 | Fáze | Co se udělá | Brána | Čti |
 |---|---|---|---|
-| 0. Příprava | uvítání, výchozí bod, podklady (`tools/vstup.mjs`), projekt (`tools/novy_film.mjs`), knihovny | **souhlas se stažením** | `uvitani.md`, `instalace.md`, bez rodokmenu `bez-rodokmenu.md` |
+| 0. Příprava | uvítání, výchozí bod, podklady (`tools/vstup.mjs`), projekt (`tools/novy_film.mjs`), knihovny | **souhlas se stažením** | `uvitani.md`, `instalace.md`, bez rodokmenu `bez-rodokmenu.md`, chce-li ho teprve udělat `nejdriv-rodokmen.md` |
 | 1. Očekávání | příležitost, otázky, `docs/zadani.md`, tempo do `data/limity.json` | **shrnutí a strop útraty** | `ocekavani.md`, `prilezitosti.md` |
 | 2. Připravenost | `npm run pripravenost`, doptat se, `npm run export` | verdikt | `data-z-rodokmenu.md`, `soukromi.md`, chybí-li příběhy `pametnik.md` |
 | 3. Námět | dva náměty, u každého „kulisa: hotová / nová“, aspoň jeden na hotové; osnova vybraného, dobové karty | **námět** | `pribeh-a-scenar.md`, `dobovy-kontext.md` |
@@ -67,6 +68,7 @@ seznam staré → nové. **Nikdy se nesvěřuje:** námět, vzorová scéna, nov
 | 13. Doplňování | nová fakta, předělat jen dotčené scény | **změněný text** | `doplneni-faktu.md` |
 
 Tři stupně: **vzorová scéna → krátký film 3–5 minut → celý film.** Po každém jde skončit. Začíná se vždy vzorovou scénou.
+Cíl si uživatel volí hned v uvítání. Kdo chce celou kroniku, má ji od začátku v zadání (`film.delka`: `cely`) a námět i osnova s ní počítají; kratší stupně jsou pak zastávky, ne náhrada.
 Hrubý střih nepřeskakuj, je to poslední místo, kde je velká změna levná.
 Scéna v `data/script.json` po založení je jen ukázka. Než začneš psát film uživatele, nahraď ji jeho scénou.
 

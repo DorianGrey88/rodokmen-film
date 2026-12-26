@@ -25,7 +25,7 @@ node <skill>/tools/novy_film.mjs <nová složka filmu> --rodokmen <složka rodok
 4. Po každé změně v rodokmenu `npm run fakta`.
 
 Když skript napíše, že **export rodokmenu chybí nebo je starý**, zastav se a požádej uživatele, aby ho obnovil ve skillu `rodokmen`
-(ve složce rodokmenu `cd web && npm run data`). Zapisuje to do rodokmenu, proto to nedělej potichu za něj.
+(otevře složku rodokmenu a napíše „Obnov data pro web, chci z nich film“; je to `npm run data` ve složce `web`). Zapisuje to do rodokmenu, proto to nedělej potichu za něj.
 
 ## `film.config.json`
 | Pole | Význam |
@@ -63,7 +63,7 @@ Jak číst osoby:
 | DOPLNIT PODKLADY | jen u podkladů bez rodokmenu: chybějí vzpomínky; rozhovor podle `pametnik.md`, zápis do `rodina.json`, převod |
 | CHYBÍ SVOLENÍ | podklady bez rodokmenu: příběhy jsou, ale o člověku, který zemřel nedávno. Zeptej se, kdo z rodiny dovolí o něm mluvit, a zapiš `svoleni`. Další vyprávění nechtěj |
 | VZOROVÁ SCÉNA | podklady bez rodokmenu: jeden dobrý příběh. Začni vzorovou scénou, na krátký film přidej druhý |
-| ZPĚT DO RODOKMENU | vysvětli uživateli proč a pošli ho do skillu `rodokmen` s konkrétním úkolem |
+| ZPĚT DO RODOKMENU | vysvětli uživateli proč a pošli ho do skillu `rodokmen` s konkrétním úkolem (`nejdriv-rodokmen.md`) |
 
 Počítají se **příběhy, ne jména**: stovky předků s daty nestačí. Kandidát má konkrétní osobu a zvrat, k tomu aspoň dvě věci z trojice rok, místo, doklad.
 Kandidáty navrhuje skript podle slov, takže je projdi: sluč podobné, vyhoď nudné, zeptej se na chybějící. „Námět z dat“ (zemřel v roce cholery)

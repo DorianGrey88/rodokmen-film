@@ -23,7 +23,7 @@ textu: otázku filmu, háček i větu na konec musí mít každá rodina svou. B
 - **Záložní plán domluv hned:** na akci se pustí jen hotová vzorová scéna a promítnou se rodinné fotky zvlášť, zbytek filmu přijde později („na Vánoce“).
   Po vzorové scéně řekni, která varianta to bude.
 - **Hotovou mám zatím jen kovárnu, jiné místo se musí nakreslit a stojí to víc.** Řekni to dřív, než se člověk zamiluje do námětu. U každého námětu napiš „kulisa: hotová / nová“
-  a aspoň jeden postav na hotové. Krátký film ať nemá víc než dvě nové. Kostry níže jsou příklady příběhu, ne toho, co je nakreslené.
+  a aspoň jeden postav na hotové. Krátký film ať nemá víc než jednu novou. Kostry níže jsou příklady příběhu, ne toho, co je nakreslené.
 - Hudbu ber podle nálady níže, konkrétní skladbu a licenci podle `hudba-a-zvuky.md`.
 - Film ukazuj po proslovu, ne při jídle. Po titulcích nech chvíli ticho, lidé začnou vyprávět. To je ten pravý konec; klidně to nahrajte (`pametnik.md`).
 

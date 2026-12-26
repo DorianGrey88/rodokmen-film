@@ -10,6 +10,8 @@ Pořadí je u obou cest jiné až od čtvrtého kroku. Řekni ho předem:
 | rodokmenu | přivítat → příležitost → doporučení → souhlas se stažením a složkou → první obrázek → povídání o filmu |
 | stromu, fotek, vzpomínek | přivítat → příležitost → doporučení → **povídání o jednom člověku** → souhlas a založení → první obrázek → zbytek otázek |
 
+| ničeho, rodokmen teprve chce | přivítat → příležitost a termín → co by to mělo být nakonec → rozhovor s pamětníkem, nebo rodokmen → **věta, se kterou se vrátí** (`nejdriv-rodokmen.md`) |
+
 U druhé cesty: „Nejdřív mi povíte o jednom člověku, pak teprve založím film.“ Bez podkladů se film založit nedá.
 Co už zaznělo, na to se neptej. Napsal-li člověk rovnou „chci film babičce k osmdesátinám, máme jen fotky“, přejdi z první zprávy hned k doporučení.
 **Tři věci ale zazní vždycky, i ve zkráceném uvítání, každá jednou krátkou větou:**
@@ -46,10 +48,10 @@ Ptá-li se dál, odpověz jen na to, na co se ptá:
 ## 2. Odkud začneme
 | Má | Řekni | Potom |
 |---|---|---|
-| projekt ze skillu `rodokmen` | „Výborně, to je nejlepší začátek. Budu z něj jen číst. Kde ta složka je?“ | `instalace.md` |
+| projekt ze skillu `rodokmen` | „Výborně, to je nejlepší začátek. Budu z něj jen číst. Kde ta složka je?“ Ptej se na ni samostatně. | hned jen kontrola (`instalace.md`, krok 1, nic nezapíše); je-li export starý, dej obnovit teď a mezitím pokračuj příležitostí; zbytek instalace až po doporučení |
 | strom na internetu nebo v programu | „Stáhneme z něj jeden soubor, poradím kde. Strom má jména a data; příběhy si potom dopovíme.“ | `bez-rodokmenu.md`, GEDCOM |
-| fotky a vzpomínky | „To stačí. Stačí jeden člověk a dvě věci, které se mu opravdu staly, roky k nim znát nemusíte. O kom byste chtěli vyprávět nejvíc?“ Zemřel-li před méně než 30 lety, rovnou: „A kdo z rodiny může říct, že o něm film smí mluvit?“ | `bez-rodokmenu.md`, ručně |
-| nic, chce teprve pátrat | „Máte dvě cesty: začít tím, co si rodina pamatuje, nebo nejdřív hledat v matrikách. Pokud žije někdo, kdo pamatuje, začal bych u něj, to spěchá.“ | `pametnik.md`, nebo skill `rodokmen` |
+| fotky a vzpomínky | „To stačí. Stačí jeden člověk a dvě věci, které se mu opravdu staly, roky k nim znát nemusíte. O kom byste chtěli vyprávět nejvíc?“ Zemřel-li před méně než 30 lety, rovnou: „A kdo z rodiny může říct, že o něm film smí mluvit?“ Tyhle otázky polož až po příležitosti a doporučení. | `bez-rodokmenu.md`, ručně |
+| nic, chce teprve pátrat | „Máte dvě cesty: začít tím, co si rodina pamatuje, nebo nejdřív hledat v matrikách. Pokud žije někdo, kdo pamatuje, začal bych u něj, to spěchá. S hledáním vám pomůže jiný průvodce, nainstaluju ho s vámi a řeknu, kdy se vrátit k filmu.“ | `pametnik.md`, nebo `nejdriv-rodokmen.md` |
 
 ## 3. K jaké příležitosti
 > **Má to být k nějaké události, třeba k narozeninám nebo na sraz, nebo jen tak pro rodinu? A je na to termín?**
@@ -59,6 +61,24 @@ Fotky oslavence jdou promítnout zvlášť před filmem.“ Je-li termín do dvo
 „Na oslavě pustíme tuhle jednu scénu, k ní promítneme vaše fotky, a zbytek přijde třeba na Vánoce.“ Termín zapiš do `STAV.md` a po vzorové scéně, po každém kroku i změně sám řekni, jestli se stihne.
 
 ## 4. Jedno doporučení
+Nejdřív ukaž, kam až se dá dojít. Tři věty, bez tabulky, jen když to člověk ještě neřekl sám:
+> Film může být **jedna scéna** kolem minuty, **krátký film** na tři až pět minut o jednom příběhu, nebo **celá kronika** na dvacet minut i víc, kde se střídají rody a k tomu, jak se tehdy žilo.
+> Začátek je u všech stejný, jedna scéna, a po každém stupni se rozhodnete, jestli dál. **Co by to mělo být nakonec?**
+
+| Chce | Řekni, co to obnáší |
+|---|---|
+| jednu scénu | jeden člověk a jedna příhoda; nejlevnější způsob, jak to zkusit |
+| krátký film | dva až tři zlomy v jedné rodině, nejvýš jedno nové prostředí |
+| celou kroniku | aspoň tři rody, kolem dvanácti příběhů a rodokmen; mnoho večerů a řádově desítky tisíc korun, kdyby se platilo podle spotřeby. „Tenhle průvodce vznikl při výrobě takového filmu, má 22 minut. Podle hotového průvodce ho ale ještě nikdo nevyrobil.“ |
+
+Doporučení pro kroniku rozděl na dvě zprávy: nejdřív co obnáší (tabulka výš), potom návrh. Kovárnu, cenu a soukromí z přivítání neopakuj.
+> **Navrhuji:** celou kroniku, česky. Půjdeme po schodech: jedna scéna, podle ní cena, potom krátký film, který bude její první částí. Ten pustíme na letním srazu, celou kroniku si rodina užije líp doma.
+> Na každém schodu se rozhodnete, jestli dál. **Proč:** po každém máte hotovou věc a nic z ní se nezahodí. Stačí napsat „ano“, nebo co byste chtěli jinak.
+
+Chce-li „všechny větve“, řekni, že rodokmen vede předky jednoho člověka; příběhy bočních větví je potřeba posbírat od příbuzných.
+
+„Nevím“ = krátký film. Celou kroniku nerozmlouvej, jen řekni pořadí: scéna, z ní cena, potom krátký film, který se stane její první částí.
+
 Jazyk a velikost štábu nejsou otázky, ale součást návrhu. Na jazyk se ptej, jen když část rodiny česky nerozumí.
 > **Navrhuji:** krátký film, asi čtyři minuty, česky, na babiččiny osmdesátiny. Nejdřív z něj uděláme jednu scénu. Pracovat budu v malé sestavě:
 > většinu rolí zastanu sám a kontrolu vždy udělá čerstvý kontrolor, který u práce nebyl (taky umělá inteligence). **Proč:** je to nejlevnější cesta, jak zjistit, jestli se vám to líbí,
@@ -69,7 +89,7 @@ K doporučení patří i místo děje: „**Hotovou mám zatím jen kovárnu.** 
 
 | Volba | Doporuč | Kdy jinak |
 |---|---|---|
-| délka | krátký film 3–5 minut, začít vzorovou scénou | celý film až po krátkém |
+| délka | krátký film 3–5 minut, začít vzorovou scénou | celá kronika, když ji chce: zapsat jako cíl, cestou se zastavit u scény a krátkého filmu |
 | jazyk | čeština | slovensky nebo anglicky až z hotové české verze (`jazyky.md`); příbuzným často stačí titulky |
 | sestava | malá | plná: vysoký tarif a celý film; říct, že spotřebuje víc |
 
@@ -80,7 +100,10 @@ Leží-li v cloudu (OneDrive, iCloud, Dropbox) i rodokmen nebo podklady, řekni 
 > Teď připravím složku pro film, třeba `Filmy-rodina/film-novakovi` ve vaší domovské složce. Stáhnou se do ní pomocné programy, asi 400 MB, a při prvním obrázku ještě prohlížeč (asi 300 MB),
 > který film kreslí. Do rodokmenu nic nezapíšu. **Můžu začít, a sedí vám ta složka?**
 
-Po založení ukaž první obrázek z jejich počítače:
+**Hned po založení zapiš, co už zaznělo, jinak se to restartem ztratí:** do `STAV.md` cíl nakonec, výchozí bod, příležitost, jazyk, termín a sestavu, do `docs/zadani.md` (kostra je v `ocekavani.md`) totéž
+a všechno, co člověk řekl o rodině. Cíl dej i do `film.config.json`, `film.delka`: `vzorova-scena`, `kratky`, `cely`. V nové konverzaci se na nic z toho neptej znovu.
+
+Potom ukaž první obrázek z jejich počítače:
 > **Kde jsme:** film je založený a kreslení u vás funguje, tohle je zkušební kovárna. **Co navrhuji:** zavřete Claude Code, otevřete ho znovu přímo
 > v téhle složce (v aplikaci vyberte tuhle složku při nové konverzaci, v terminálu do ní nejdřív přejděte) a napište „pokračuj ve filmu“. **Proč:** načte se tím štáb a zámek, který chrání váš rodokmen. Pak vám položím ještě pět krátkých otázek o tom, jaký má film být.
 
@@ -101,6 +124,12 @@ Vždy stejný tvar: kde jsme, co je hotové, co navrhuji dál a proč. „Proč�
 | hotový film | Film je hotový. – Pusťte si ho tam, kde se bude promítat. – Zvuk na televizi bývá jiný než v notebooku. |
 
 Před pauzou dodej: „Až budete chtít pokračovat, otevřete složku filmu a napište ‚co teď?‘.“
+
+### Pauza dřív, než je film založený
+Rozhovor s pamětníkem, přerušené povídání, restart kvůli instalaci: `STAV.md` ještě není a s konverzací by se ztratil i cíl. **Vždy předem pošli větu, kterou si člověk uloží**, a řekni, kde ji napsat:
+> Až budete pokračovat, otevřete Claude Code ve složce [podklady, nebo prázdná složka] a napište: **„Pokračujeme ve filmu o naší rodině. Chci [krátký film / celou kroniku] k [příležitost] do [termín]. Mám [rozhovor s babičkou / rodokmen ve složce … / fotky].“**
+
+Odchází-li za pamětníkem, dodej: „Co vám poví, nahrajte nebo si napište a přineste, nic jiného teď zakládat nemusíte.“ Chce-li kroniku, rodokmen přijde na řadu potom.
 
 ## 6. „Co teď?“
 Přečti `STAV.md`. Vyber **první** bod, který platí:

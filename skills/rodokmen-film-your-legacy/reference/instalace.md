@@ -23,7 +23,7 @@ Bez rodokmenu nejdřív povídání o jednom člověku a podklady (`bez-rodokmen
    `node "SKILL_DIR/tools/novy_film.mjs" --kontrola --rodokmen "<složka rodokmenu>"`
    ✖ se musí vyřešit, ⚠ jen řekni uživateli.
 2. **Chybí Node?** Ať si uživatel nainstaluje verzi 24 LTS z <https://nodejs.org>, nebo mu po souhlasu nabídni instalaci
-   (Windows `winget install OpenJS.NodeJS.LTS`, Mac `brew install node`). Potom otevřít nový terminál, případně restartovat Claude Code.
+   (Windows `winget install OpenJS.NodeJS.LTS`, Mac `brew install node`). Potom otevřít nový terminál, případně restartovat Claude Code. **Před restartem pošli větu pro návrat** (`uvitani.md`, „Pauza dřív, než je film založený“).
 3. **Kam s filmem:** domovská složka, třeba `Filmy-rodina/film-novakovi`. Ne do Dokumentů, na Windows i Macu bývají v OneDrive nebo iCloudu, aniž to člověk ví.
    Zjisti skutečnou celou cestu a nech ji potvrdit. Leží-li v cloudu rodokmen nebo podklady, řekni to **před** založením: data rodiny už tam jsou, film tam být nemusí.
 4. **Založit:** `node "SKILL_DIR/tools/novy_film.mjs" "<složka filmu>" --rodokmen "<složka rodokmenu>" --nazev "<název>"`
@@ -57,7 +57,7 @@ Před aktualizací `npm run uloz -- pred-aktualizaci`.
 ## Potíže
 | Co se děje | Co s tím |
 |---|---|
-| „Webový export rodokmenu chybí / je starší než data“ | zastav se; export obnoví uživatel ve skillu `rodokmen` |
+| „Webový export rodokmenu chybí / je starší než data“ | zastav se a řekni uživateli: „Otevřete novou konverzaci ve složce rodokmenu a napište: **Obnov data pro web, chci z nich film.** Až to doběhne, vraťte se sem a napište ‚hotovo‘.“ Pak kontrolu zopakuj |
 | „Jiný formát dat“ | neobcházej; výpis obsahuje jen názvy polí, může do Issues |
 | export končí kódem 2 | není to chyba, našla se chráněná osoba; `soukromi.md` |
 | film se nedělá, soukromí neprošlo | totéž, `npm run soukromi` |

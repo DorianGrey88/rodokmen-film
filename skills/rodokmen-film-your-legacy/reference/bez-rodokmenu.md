@@ -12,7 +12,7 @@ složku podkladů, kterou film čte stejně jako rodokmen, se stejnou ochranou �
 |---|---|
 | strom na MyHeritage, Ancestry, Geni, v Gramps… | GEDCOM, k němu rozhovor: strom má jména, ne příběhy |
 | pár fotek, vyprávění, rodinnou bibli | ručně: ty se ptáš, ty vyplňuješ `rodina.json` |
-| chuť hledat v matrikách | skill `rodokmen` (<https://github.com/sarsonj/rodokmen-skill>), film až potom |
+| chuť hledat v matrikách | nejdřív rodokmen, film až potom: `nejdriv-rodokmen.md` |
 
 Jde začít bez rodokmenu a později přejít. Znamená to nový projekt filmu; scény, texty a kulisy se do něj přenesou, vazby na osoby se opraví.
 
@@ -23,6 +23,8 @@ node <skill>/tools/vstup.mjs <podklady> --gedcom <strom.ged>     nebo   --rucne
 node <skill>/tools/vstup.mjs <podklady>                          znovu po každé změně rodina.json
 node <skill>/tools/novy_film.mjs <film> --rodokmen <podklady> --nazev "Název"
 ```
+0. **Nejdřív počítač a složka.** Spusť `node <skill>/tools/novy_film.mjs --kontrola`. Nejde-li ani `node`, řeš instalaci podle `instalace.md`, krok 2, dřív, než se začneš ptát na rodinu.
+   Pak jedna otázka: „Založím vám složku `Filmy-rodina` v domovské složce, bude v ní film i to, co mi povíte. Sedí?“
 1. Založ podklady. Vznikne `rodina.json`, **jediný soubor, který se upravuje**. Ostatní vyrábí převod.
 2. Kód 2 = **zastaveno, zbývají otázky**. Není to chyba. Polož je uživateli po dvou, odpovědi zapiš a převeď znovu.
 3. Založ film. Dál platí běžné fáze: `npm run pripravenost`, `npm run export`, námět.
@@ -43,7 +45,7 @@ Soubor končí na `.ged`. Přišel-li zabalený, rozbal ho. Stahuje a přihlašu
 
 ### Koho zvolit jako hlavní osobu
 Od ní se počítají předci. Najdi ji: `--hledat "Jan Novák"` vypíše lidi i s `id`.
-Zvol **nejmladšího, pro koho film vzniká** (vnučku, dítě), ne zemřelého dědečka. Jinak film ztratí babičku: není to jeho předek.
+Zvol **nejmladšího v rodině, od koho se dá počítat** (vnučku, dítě), ne zemřelého dědečka ani toho, komu film dáváte. Příklad: film je dárek babičce, hlavní osoba je přesto vnučka. Jinak film ztratí všechny mezi nimi.
 
 ### Kdo strom sestavil: `puvod`
 | Hodnota | Kdy | Ve filmu |
@@ -114,8 +116,8 @@ Rozpory (úmrtí před narozením, dvoje rodiče) potvrdit nejde, ty se opravuj�
 Pod „K doptání“ jsou věci, které práci nestaví: datum 3/4/1920 (den, nebo měsíc?), dvě Lhoty, předek bez jména. Zeptej se, až na ně dojde.
 
 ## Rozhovor místo rodokmenu
-Asi půl hodiny, klidně nadvakrát. Tři kola:
-1. **Kdo.** „Pro koho film je? Kdo jsou jeho rodiče a prarodiče?“ Stačí křestní jména, příjmení a zhruba roky.
+Asi půl hodiny, klidně nadvakrát; před přestávkou pošli větu pro návrat (`uvitani.md`, „Pauza dřív, než je film založený“). Tři kola:
+1. **Kdo.** „Kdo je u vás v rodině nejmladší? Kdo jsou jeho rodiče a prarodiče?“ Komu film dáte, je jiná otázka a patří k příležitosti. Stačí křestní jména, příjmení a zhruba roky.
 2. **Co.** „Pošlete mi tři fotky, které byste zachránili při požáru, a ke každé jednu větu.“ Potom ke každé: kdo na ní je, kde to je, co se stalo chvíli předtím.
 3. **Příběh.** Otázky z `pametnik.md`. Ptej se na věci a zvyky, ne na životopisy.
 

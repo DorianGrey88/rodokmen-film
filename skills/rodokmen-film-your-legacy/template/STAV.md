@@ -4,7 +4,8 @@
      Nepiš sem jména, příběhy ani údaje rodiny, soubor není chráněný v .gitignore. Ty patří do docs/. -->
 
 - **Fáze:** 0. Příprava
-- **Stupeň:** vzorová scéna
+- **Stupeň teď:** vzorová scéna
+- **Cíl nakonec:** – (jedna scéna / krátký film / celá kronika)
 - **Výchozí bod:** – (rodokmen / GEDCOM / fotky a vzpomínky)
 - **Příležitost a jazyk:** –, čeština
 - **Termín:** – · stihne se: ano / ne / nevím

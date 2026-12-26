@@ -19,7 +19,7 @@ Vkus zjištěný otázkou stojí minutu, vkus zjištěný předěláváním stoj
 | Kdo se bude dívat a kdy? | rodina doma u televize · oslava nebo sraz · jeden člověk jako dárek · hlavně děti |
 | Co si mají po skončení říct? | „odkud jsme“ · „co všechno vydrželi“ · „tohohle jsem neznal“ · vlastní věta |
 | Kam až film smí? | jen nejbližší · širší rodina · možná někdy veřejně |
-| Jak má být dlouhý a do kdy? | krátký 3–5 minut · jen vzorová scéna · kolem 10 minut · 20 a víc; termín |
+| Jak má být dlouhý a do kdy? | krátký 3–5 minut · jen vzorová scéna · celá kronika, 20 minut a víc; termín. Kdo chce kolem 10 minut, patří k celému filmu, jen s méně kapitolami |
 
 Po tomhle kole vyber kartu příležitosti z `prilezitosti.md` a další kola předvyplň podle ní.
 Delší film než krátký je až další stupeň. Řekni to hned, ať je jasné, že se začne vzorovou scénou.
