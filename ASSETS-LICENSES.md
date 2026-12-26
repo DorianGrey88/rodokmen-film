@@ -13,7 +13,7 @@ Každý soubor tu musí mít řádek:
 | Soubor | Co to je a autor | Licence |
 |---|---|---|
 | `ukazka-kovarna.jpg` | snímek zkušební scény z tohoto repozitáře, vymyšlená postava, nakresleno v kódu | MIT |
-| `hrebik.jpg` | snímek z ukázkového filmu Hřebík, vymyšlené postavy, nakresleno v kódu | MIT |
+| `hrebik.jpg`, `banner.jpg` | snímky z ukázkového filmu Hřebík, vymyšlené postavy, nakresleno v kódu | MIT |
 
 ## Ukázkový film
 Video je ve větvi `ukazka`. Zdroje hudby, ruchů a hlasu jsou vypsané tam v `README.md`.

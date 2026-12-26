@@ -1,167 +1,195 @@
-# Film o vaší rodině
+# Film o vaší rodině – skill pro Claude Code
 
-**Průvodce pro Claude Code, se kterým si vyrobíte animovaný film o svých předcích.** V něm kovář Václav Novák není řádek v tabulce,
-ale člověk, který ještě za tmy rozdělává oheň. Film je česky, s malovanou krajinou a příběhy, které máte doložené nebo si je rodina pamatuje. Vyprávět může někdo z vás, placený hlas, nebo jen titulky.
+![Čtyři obrazy z filmu Hřebík: chalupa v noci, kovář, Kateřina s prstenem a prsten mezi knoflíky](docs/banner.jpg)
 
-> **Navazuje na skill [rodokmen](https://github.com/sarsonj/rodokmen-skill) od Jindřicha Šaršona a bez jeho skvělé práce by nevznikl.**
-> Rodokmen vám pomůže předky najít v matrikách a poskládat jejich příběh. My jsme potom hledali cestu, jak to všechno nejlépe podat rodině,
-> aby to zaujalo i toho, kdo by tabulku jmen nikdy neotevřel. Vyšel z toho film a tenhle průvodce, jak si vyrobit vlastní.
+Claude vás provede výrobou animovaného filmu o vašich předcích, **od rodokmenu, fotek a vzpomínek až k hotovému videu**
+s malovanou krajinou, vyprávěním, hudbou a příběhy, které máte doložené nebo si je rodina pamatuje.
+Je určený pro lidi, kteří nikdy nedělali film ani neprogramují. Technickou práci dělá Claude, vy vyprávíte, rozhodujete a schvalujete.
 
-![Kovář u výhně, obrázek ze zkušební scény o vymyšlených Novákových](skills/rodokmen-film-your-legacy/reference/ukazka-kovarna.jpg)
+**Navazuje na skill [rodokmen](https://github.com/sarsonj/rodokmen-skill) od Jindřicha Šaršona a bez jeho skvělé práce by nevznikl.**
+Rodokmen vám pomůže předky najít v matrikách a poskládat jejich příběh. My jsme potom hledali cestu, jak to všechno nejlépe podat rodině,
+aby to zaujalo i toho, kdo by tabulku jmen nikdy neotevřel. Vyšel z toho film a tenhle průvodce, jak si vyrobit vlastní.
 
-**Podívejte se, co z toho může být:** [Hřebík](https://github.com/DorianGrey88/rodokmen-film-your-legacy/blob/ukazka/hrebik.mp4), krátký film o vymyšlených Novákových, 3 minuty 43 sekund, se zvukem. Kdyby se nepřehrál, stáhněte si ho tlačítkem „Download raw file“.
+**Autor a správce:** DorianGrey88 ([GitHub](https://github.com/DorianGrey88))
 
+**Aktuální verze: 0.1.0 (rozpracovaná, stav k 26. 12. 2026).** Jak aktualizovat, najdete v části [Aktualizace](#aktualizace), přehled změn v [CHANGELOG.md](CHANGELOG.md).
+
+> **Než začnete**
+>
+> Skill je **na začátku**. Vznikl při práci na skutečném filmu jedné rodiny a zatím jsme podle něj sami vyrobili jen krátkou ukázku.
+> Nikdo cizí ho ještě nezkoušel. Hotové prostředí je v něm jen jedno, kovárna, ostatní se kreslí nově.
+>
+> **Umělá inteligence dělá chyby.** Splete si dobu, přidá drobnost, kterou nikdo nedoložil, nakreslí divnou ruku. Skill se tomu brání:
+> co jeden vytvoří, kontroluje jiný, a nejisté věci jsou označené. Za to, co film o vaší rodině řekne, ale ručíte vy.
+> Claude navíc **neslyší zvuk**. Hlas a hudbu musíte posoudit sami.
+>
+> **Stojí to čas a peníze.** Začněte jednou scénou a teprve podle ní se rozhodněte, jestli pokračovat. Víc v části [Kolik to stojí](#kolik-to-stojí).
+>
+> Kdo chce mít jistotu nebo osobní přístup, ať se obrátí na filmaře. Scénář a doložené příběhy odsud mu můžou posloužit jako podklad.
+>
+> **Děláte filmy, animaci nebo historii?** Každá kritika pomůže. Uvidíte-li chybu v postupu, v kresbě nebo v dobových detailech,
+> [založte issue](https://github.com/DorianGrey88/rodokmen-film-your-legacy/issues).
+
+**Něco nefunguje, nebo jste se zasekli?**
+[Založte prosím issue na GitHubu →](https://github.com/DorianGrey88/rodokmen-film-your-legacy/issues/new/choose)
+(víc v části [Zpětná vazba](#zpětná-vazba-a-vaše-zkušenosti)).
+
+## Jak vypadá film
 [![Václav a Kateřina s prstenem z podkováku, snímek z filmu Hřebík](docs/hrebik.jpg)](https://github.com/DorianGrey88/rodokmen-film-your-legacy/blob/ukazka/hrebik.mp4)
 
-Nemusíte umět programovat, kreslit ani stříhat. Vy vyprávíte, rozhodujete a schvalujete. Průvodce vás vede krok za krokem.
+Ukázkový film **Hřebík** vypráví o vymyšlené rodině Novákových. V roce 1786 ukove kovář Václav prsten z podkováku a film ho sleduje
+přes sedm scén až do dneška. Má 3 minuty 43 sekund, hudbu a skutečné ruchy. Vypráví ho umělý hlas z placené služby ElevenLabs.
+**[Pusťte si ho →](https://github.com/DorianGrey88/rodokmen-film-your-legacy/blob/ukazka/hrebik.mp4)** Když se nepřehraje, stáhněte ho tlačítkem „Download raw file“.
 
-> **Rozpracovaná verze 0.1.0.** Krátký ukázkový film podle ní vyrobili její autoři, nikdo cizí ji ještě nezkoušel. V šabloně chybí hudba a většina kulis, vložení hlasu jsme na živém člověku ještě nezkoušeli.
-> Co je hotové, najdete v tabulce [Co umí a co ne](#co-umí-a-co-ne). Chcete-li hotový film hned, počkejte na další verzi.
+## Co budete potřebovat
+- **Z čeho vyprávět.** Stačí jedno: rodokmen ze skillu [rodokmen](https://github.com/sarsonj/rodokmen-skill) (vyzkoušeno s verzí 0.12.1), strom z internetu
+  nebo programu (soubor GEDCOM), nebo pár fotek a vzpomínek. Úplně postačí jeden člověk a dvě věci, které se mu opravdu staly.
+- **Claude Code** ([jak ho získat](https://code.claude.com/docs)) a placené předplatné Claude, nebo přístup přes API (platí se podle spotřeby).
+  Film je dlouhá práce a spotřebuje hodně. Který tarif na něj stačí a kolik večerů zabere, jsme zatím nezměřili. Napoví vám až první scéna.
+- **Počítač s Windows**, aspoň 8 GB paměti a 15 GB volného místa. **Mac a Linux** by mohly fungovat, ale nikdo je nevyzkoušel.
+- **Node.js 24 LTS** z [nodejs.org](https://nodejs.org). Nemusíte ho instalovat předem, Claude zkontroluje, co chybí, a poradí.
+- **Internet a asi 700 MB na disku** pro pomocné programy (asi 400 MB) a prohlížeč, který film kreslí (asi 300 MB). Claude se před stažením zeptá.
+- Volitelně placený hlas od [ElevenLabs](https://elevenlabs.io/pricing). Jde to i s vaším hlasem z telefonu, nebo jen s titulky.
 
-## Od instalace k první minutě
+## S jakými modely to vzniklo
+- **Stav k 26. 12. 2026 (verze 0.1.0):** skill i ukázkový film vznikly v Claude Code s modelem **Claude Opus 5.6**, včetně pomocníků, kteří kreslí a kontrolují.
+- Jiný model jsme se skillem nezkoušeli. U slabšího počítejte s horší kresbou a s víc opravami.
 
-### 1. Co budete potřebovat
-| | |
-|---|---|
-| **Z čeho vyprávět** | stačí **jedno**: rodokmen ze skillu [rodokmen](https://github.com/sarsonj/rodokmen-skill) · strom z internetu nebo programu (soubor GEDCOM) · pár fotek a vzpomínek |
-| **Claude Code** | program, ve kterém Claude pracuje se soubory ve vašem počítači; [jak ho získat](https://code.claude.com/docs). Potřebuje placené předplatné, nebo přístup přes API (platí se podle spotřeby) |
-| **Počítač** | Windows, aspoň 8 GB paměti a 15 GB volného místa |
-| **Node.js** | verze 24 LTS z [nodejs.org](https://nodejs.org); když chybí, Claude s instalací poradí |
+## Instalace
 
-**Mac a Linux nikdo nevyzkoušel.** Mohly by fungovat. Když to zkusíte, napište, jak to dopadlo.
-
-### 2. Instalace
-Průvodce je **plugin**, doplněk do Claude Code.
-1. Otevřete Claude Code v jakékoli prázdné složce.
-2. Do pole, kam se píše Claudovi, vložte postupně tyhle dva řádky, po každém stiskněte Enter:
+### Varianta A – jako plugin (doporučeno)
+V Claude Code napište postupně:
 ```
 /plugin marketplace add DorianGrey88/rodokmen-film-your-legacy
 /plugin install rodokmen-film-your-legacy@rodokmen-film-your-legacy
 ```
-3. Claude Code zavřete a znovu otevřete.
+Pak Claude Code restartujte. Hlásí-li instalace chybu se slovem „git“, doinstalujte [Git](https://git-scm.com) a zkuste to znovu.
+Na čistých Windows jsme instalaci zatím nezkoušeli. Nejde-li to, použijte variantu B.
 
-Hlásí-li instalace chybu se slovem „git“, doinstalujte [Git](https://git-scm.com) a zkuste to znovu. Na čistých Windows jsme to zatím nezkoušeli.
-Dokud je tahle stránka soukromá, funguje to jen lidem, kteří k ní mají přístup. Nejde-li to vůbec, je tu [ruční instalace](#ruční-instalace).
+Dokud je tahle stránka soukromá, funguje to jen lidem, kteří k ní mají přístup.
 
-### 3. První věta
-Napište:
-> Chci film o naší rodině.
+### Varianta B – ručně
+Stáhněte repozitář (zelené tlačítko **Code → Download ZIP**), rozbalte ho a zkopírujte složku `skills/rodokmen-film-your-legacy` do `~/.claude/skills/`
+(na Windows `C:\Users\<jméno>\.claude\skills\`). Výsledek: `~/.claude/skills/rodokmen-film-your-legacy/SKILL.md`. Pak Claude Code restartujte.
 
-Claude vás přivítá, zeptá se, z čeho můžete vyjít a k jaké příležitosti film je, a navrhne jednu cestu. Stačí s ní souhlasit.
-Máte-li rodokmen, připraví složku pro film a hned ukáže první obrázek. Začínáte-li ze stromu nebo z fotek, **nejdřív mu povíte o jednom člověku** a teprve pak se film založí.
-Stačí dvě věci, které se mu opravdu staly, roky znát nemusíte. Zemřel-li před méně než 30 lety, je potřeba svolení nejbližších. Než něco stáhne (asi 400 MB pomocných programů a při prvním obrázku ještě prohlížeč, který kreslí, na disku asi 300 MB) nebo zaplatí, zeptá se.
+### Aktualizace
+Claude Code u pluginů od jiných autorů než Anthropic nové verze sám nehlídá.
+- **Automaticky:** jednou v `/plugin` na kartě **Marketplaces** vyberte `rodokmen-film-your-legacy` a zapněte automatické aktualizace (Enable auto-update).
+- **Ručně** v terminálu:
+  ```
+  claude plugin marketplace update rodokmen-film-your-legacy
+  claude plugin update rodokmen-film-your-legacy@rodokmen-film-your-legacy
+  ```
+- **Po instalaci variantou B** stáhněte nový ZIP a složku skillu nahraďte novou.
 
-### 4. Povídání
-Odpovíte na **pět otázek**, vždy nejvýš na dvě najednou: kdo se bude dívat a kdy, o kom vyprávět, co nesmí zaznít, kdo má jednou vyprávět a kolik to smí stát.
-Náladu, tempo a hudbu Claude navrhne podle příležitosti a doptá se až nad hotovou scénou. „Nevím, vyber“ je v pořádku. Kdo si chce povídat déle, může.
+Potom Claude Code restartujte. Rozdělaný film vám Claude nabídne převést na novou verzi, vaše data ani vlastní úpravy přitom nepřepíše.
 
-### 5. První minuta
-Vyberete jeden ze dvou námětů a vznikne z něj **jediná scéna, 30 až 60 vteřin**. Na ní uvidíte kresbu, tempo i první skutečnou spotřebu.
-Teprve potom se rozhodnete, jestli pokračovat. Bude s titulky, nebo s vaším hlasem, když ji namluvíte na telefon. Hudbu a zvuky do ní Claude stáhne, jen když mu je odsouhlasíte, jinak bude němá.
-**Hotové prostředí je zatím jen kovárna.** Jiné místo se musí nakreslit a stojí to víc; u každého námětu to bude napsané.
+## První spuštění
+1. Spusťte Claude Code v jakékoli prázdné složce a napište:
+   > Chci film o naší rodině.
+2. Claude se zeptá, z čeho můžete vyjít a k jaké příležitosti film je, a navrhne jednu cestu. Pak přijde pět krátkých otázek:
+   kdo se bude dívat a kdy, o kom vyprávět, co nesmí zaznít, kdo má vyprávět a kolik to smí stát. „Nevím, vyber“ je v pořádku.
+   Se svolením pak stáhne pomocné programy a založí složku filmu ve vaší domovské složce. Nemáte-li rodokmen, nejdřív mu povíte o jednom člověku.
+3. Vyberete jeden ze dvou námětů a vznikne z něj **jediná scéna, 30 až 60 vteřin**. Na ní uvidíte kresbu, tempo i skutečnou spotřebu.
+4. **Příště otevírejte Claude Code přímo ve složce filmu** (v aplikaci ji vyberte při nové konverzaci, v terminálu napište `cd "složka filmu"` a potom `claude`)
+   a napište „co teď?“. Celou cestu vám Claude řekne při založení. Připomene vám, kde jste skončili, a naváže.
 
-### Příště
-Otevřete Claude Code **ve složce filmu**: v aplikaci ji vyberete při nové konverzaci, v terminálu napíšete `cd "složka filmu"` a potom `claude`.
-Celou cestu vám Claude napsal při založení. Pak napište **„co teď?“**. Claude řekne, kde jste skončili a co navrhuje.
-Na **„co všechno umíš?“** odpoví podle toho, jak daleko film je.
-
-## Jak to jde dál
-**Vzorová scéna → krátký film 3–5 minut → celý film.** Skončit můžete po každém stupni a vždy máte hotovou věc.
-
-| Krok | Co uděláte vy | Co vznikne |
+## Jak to probíhá
+| Fáze | Co děláte vy | Co dělá Claude |
 |---|---|---|
-| Text | přečtete ho nahlas a schválíte | scénář |
-| Hrubý střih | podíváte se na celek z jednoduchých obrázků | jistota, že příběh drží, dokud jde levně škrtat |
-| Výroba | schvalujete nové kulisy | hotové scény |
-| Zhlédnutí | sepíšete připomínky najednou | opravený film |
+| 0. Příprava | potvrdíte stažení programů | založí složku filmu |
+| 1.–2. Povídání a podklady | odpovíte na otázky, doplníte vzpomínky, určíte strop útraty | načte rodokmen, u žijících nechá jen křestní jméno, řekne, co ještě chybí |
+| 3. Námět | vyberete jeden ze dvou | navrhne příběhy, dohledá, jak se tehdy žilo |
+| 4. Vzorová scéna | schválíte kresbu, tempo a cenu | napíše, nakreslí a rozpohybuje první scénu |
+| 5.–6. Scénář a hlas | přečtete text nahlas a schválíte ho, vyberete hlas | napíše scénář, ověří fakta, připraví hlas |
+| 7. Hrubý střih | podíváte se, jestli příběh drží | složí celý film z jednoduchých obrázků |
+| 8.–10. Výroba a zvuk | schválíte nové kulisy (nakreslená prostředí), hudbu a ruchy | kreslí scénu po scéně a každou nechá zkontrolovat |
+| 11.–12. Zhlédnutí | sepíšete připomínky najednou, převezmete film | opraví je a vyrobí hotové video |
+| 13. Doplňování | řeknete, co nového jste zjistili | předělá jen scény, kterých se to týká |
 
-**Rozmyslet se můžete kdykoli.** Kratší, veselejší, jiná hudba, přidat babičku, udělat upoutávku: řekněte to vlastními slovy.
-Claude uloží dosavadní verzi, řekne, co to znamená, a pak se vrátí tam, kde práce přestala. Uložení a vrácení je vyzkoušené, samotná změna směru zatím ne.
+Skončit můžete po vzorové scéně, po krátkém filmu na 3 až 5 minut, nebo až po celém. Vždycky máte hotovou věc.
 
-## Kdo na filmu pracuje
-„Udělej mi film o rodině“ v jedné větě skončí pohyblivou tabulkou jmen. Proto má Claude osm rolí a každá hlídá něco jiného:
+**Rozmyslet se můžete kdykoli.** Kratší, veselejší, jiná hudba, přidat babičku: řekněte to vlastními slovy. Claude uloží dosavadní verzi, vysvětlí, co to znamená, a pak pokračuje.
+Uložení a návrat k dřívější verzi jsme vyzkoušeli, samotnou změnu uprostřed práce zatím ne.
 
-| Kdo | Co dělá |
-|---|---|
-| historik | ověří fakta a zjistí, jak se tehdy žilo, svítilo a pracovalo |
-| scenárista | najde příběhy a napíše vyprávění |
-| dramaturg | hlídá, aby se divák neztratil a nenudil |
-| režisér a výtvarník | vymyslí záběry, světlo a náladu |
-| animátor | scény nakreslí a rozpohybuje |
-| zvukař | hlas, hudba, ruchy a ticho |
-| kontrola | hledá chyby dřív, než je uvidí rodina |
-| porota | film kriticky ohodnotí, jako by ho viděla poprvé |
-
-Štáb se řídí 154 pravidly. Většina vznikla při práci na skutečném rodinném filmu, z chyb, které jsme udělali za vás.
-Každé kontrolovatelné pravidlo hlídá i někdo jiný než ten, kdo věc vytvořil. **Zkoušku na nastražených chybách máme za sebou dvakrát, na vymyšleném textu:** každou chybu našla aspoň jedna role, do svých návrhů ale štáb přidával drobnosti bez opory. Hodnotili to agenti, ne lidé. Pravidla jsme potom ještě zpřísnili a po poslední úpravě znovu nezkoušeli. Chyby ve skutečném obraze jsme nezkoušeli. Podrobnosti jsou v `tests/README.md`.
-Je to pořád umělá inteligence: zvuk neslyší a živého diváka nenahradí.
+### Kdo na filmu pracuje
+Claude při práci střídá osm rolí: historik, scenárista, dramaturg, režisér a výtvarník, animátor, zvukař, kontrola a porota. Dramaturga, kontrolu
+a porotu dělá vždy samostatný pomocník, který u tvorby nebyl. I to je ale umělá inteligence, poslední slovo máte vy.
+Všichni se řídí 154 pravidly, většina vznikla z chyb, které jsme udělali na skutečném filmu.
 
 ## Kolik to stojí
 Poctivě: **přesně to ještě nevíme.**
+- **Claude je největší položka.** Kdo platí podle spotřeby (přes API), dá za delší film s mnoha předělávkami řádově desítky tisíc korun.
+  S předplatným platíte jen svůj tarif, můžete ale narazit na jeho limit a muset počkat, až se obnoví.
+- **Hlas:** vlastní nahrávka je zdarma, placená služba stojí od 6 USD měsíčně bez daně (prosinec 2026) a platí se i předělávky. Film se obejde i bez hlasu, s titulky.
+- **Hudba a ruchy** jsou zdarma, když vyberete volné nahrávky.
+- **[Remotion](https://www.remotion.dev/license)**, program na video, je zdarma pro jednotlivce, neziskovky a firmy do 3 lidí.
 
-- **Claude je největší položka.** Delší film s hledáním postupu a mnoha předělávkami vyjde při cenách API řádově na desítky tisíc korun,
-  jak víme z práce na skutečném rodinném filmu. Průvodce má předělávek ubrat, kolik ušetří, ale nikdo nezměřil. S předplatným platíte svůj tarif
-  a můžete narazit na jeho limit.
-- **Hlas:** vlastní nahrávka nic nestojí, placená služba je od 6 USD měsíčně bez daně (prosinec 2026) a platí se i předělávky. Film se obejde i bez hlasu, s titulky.
-- **Hudba a zvuky** jsou zdarma, když vyberete volné nahrávky.
-- **Remotion**, program na video, je zdarma pro jednotlivce, neziskovky a firmy do 3 lidí. Větší firmy si musí koupit [licenci](https://www.remotion.dev/license).
+Na začátku si určíte strop, třeba „nejdřív jen vzorová scéna“. Claude svou spotřebu nevidí, proto vás po každé scéně poprosí o jedno číslo z příkazu `/usage`.
 
-Na začátku si určíte strop, třeba „nejdřív jen vzorová scéna“. **Claude svou spotřebu nevidí**: po každé scéně vás poprosí o jedno číslo z příkazu `/usage`,
-zapíše ho do souboru `STAV.md` a podle něj strop hlídá.
+## Co je v repozitáři
+```
+skills/rodokmen-film-your-legacy/
+  SKILL.md           průvodce pro Clauda (fáze, pravidla)
+  reference/         návody: příběh, doba, styl, hlas, hudba, soukromí, kontrola, předlohy k příležitostem
+  tools/             založení a aktualizace filmu, převod stromu a vzpomínek
+  template/          šablona filmu: kreslené postavy, kovárna, štáb, kontroly
+tests/               automatické zkoušky
+docs/                plán a obrázky
+.claude-plugin/      instalace jako plugin
+```
+Ukázkový film leží zvlášť, ve větvi [`ukazka`](https://github.com/DorianGrey88/rodokmen-film-your-legacy/tree/ukazka), aby se nestahoval s pluginem.
 
 ## Co umí a co ne
-| | Stav |
-|---|---|
-| Začít z rodokmenu | vyzkoušené na vymyšlené rodině |
-| Začít ze stromu GEDCOM, nebo z fotek a vzpomínek | vyzkoušené na vymyšlené rodině, skutečný strom z MyHeritage a podobných zatím ne |
-| Ochrana žijících | hotová, hlídá ji program |
-| Předlohy: narozeniny, svatba, sraz, vzpomínka na člověka, příběh domu, celá kronika | návody hotové, film podle nich zatím nevznikl |
-| Rozhovor s pamětníkem a jeho skutečný hlas ve filmu | návod a vzor souhlasu hotové, se skutečnou nahrávkou nevyzkoušené |
-| Štáb, návody, kontroly | hotové, na dlouhém filmu nevyzkoušené; zkouška na nastražených chybách proběhla dvakrát, jen na textu a hodnotili ji agenti |
-| Uložení a vrácení předchozí verze | hotové |
-| Změna směru uprostřed práce | postup napsaný, **nevyzkoušený** |
-| Kulisy a postavy | kovárna a 38 typů lidí podle řemesla a doby; další kulisy se dají nakreslit podle návodu |
-| Vlastní hlas z telefonu | nástroj je, začátky slov odhaduje podle pauz; zkoušený jen na umělém hlasu, **na živém člověku ne**. Šum odstranit neumí a přeřeknutí nemusí poznat |
-| Placený hlas (ElevenLabs) | nástroj je, **skutečnou službu zatím nevolal**; hlas ukázkového filmu vznikl u té služby mimo tenhle nástroj |
-| Hudba a zvuky | film je umí, soubory si vyberete sami |
-| Upoutávka na výšku, titulky pro nedoslýchavé, knížka v PDF | vyzkoušené na jedné scéně; ne na telefonu, na televizi ani v tiskárně |
-| Slovenská a anglická verze | složená z jedné scény bez hlasu, rodilý mluvčí ji nečetl |
-| Ukázkový film | hotový, [Hřebík](https://github.com/DorianGrey88/rodokmen-film-your-legacy/blob/ukazka/hrebik.mp4), 7 scén s placeným hlasem a hudbou; dělali ho autoři průvodce a většina jeho kulis v šabloně zatím není |
+**Funguje**, vyzkoušené na vymyšlené rodině:
+- Začátek z rodokmenu, ze stromu GEDCOM, nebo jen z fotek a vzpomínek. Skutečný strom z MyHeritage a podobných zatím nikdo nezkusil.
+- Ochrana žijících. Hlídá ji program, který při porušení film nevyrobí.
+- Kovárna a 38 typů postav podle řemesla a doby. Další kulisy se dají nakreslit podle návodu.
+- Uložení rozdělaného filmu a návrat k předchozí verzi.
+- Upoutávka na výšku, titulky pro nedoslýchavé, knížka v PDF, slovenská a anglická verze. Zkoušené na jediné scéně; na telefonu, na televizi ani v tiskárně ne.
+  Překlady jsou bez hlasu a rodilý mluvčí je nečetl.
 
-Neumí a umět nebude: napodobit hlas zemřelého, rozhýbat skutečnou fotku, domýšlet si fakta.
+**Připravené, ale nevyzkoušené:**
+- Vlastní hlas z telefonu. Nástroj zkoušel jen umělý hlas, šum odstranit neumí.
+- Placený hlas přes nástroj ve skillu. Hlas ukázkového filmu vznikl u stejné služby, ale mimo něj.
+- Předlohy pro narozeniny, svatbu, sraz, vzpomínku na člověka, příběh domu a kroniku.
+- Rozhovor s pamětníkem a jeho skutečný hlas ve filmu.
+- Změna směru uprostřed práce.
+- Práce všech osmi rolí na dlouhém filmu. Zkoušeli jsme jen, jestli najdou chyby schválně vložené do textu, a výsledek hodnotila zase umělá inteligence, ne lidé ([podrobnosti](tests/README.md)).
+
+**Chybí:** přibalená hudba a ruchy a další hotové kulisy. Většina kulis z Hřebíku ve skillu zatím není.
+
+**Neumí a umět nebude:** napodobit hlas zemřelého, rozhýbat skutečnou fotku, domýšlet si fakta.
 
 ## Soukromí
-- Film, data, fotky i hlas zůstávají u vás v počítači. Tenhle repozitář nic nesbírá.
-- **Claude vaše data při práci čte**, takže putují do služby Anthropic podle podmínek vašeho účtu. Zvolíte-li placený hlas, dostane text i ta služba.
-- E-maily, telefony a adresy s PSČ se do filmu nedostanou, i když jsou v poznámkách stromu.
-- Žijící vystupují jen křestním jménem, bez fotky a věku. **Platí to i pro oslavence.** Při nálezu se film nevyrobí.
-- Rodokmen se jen čte, film do něj nic nezapisuje.
-- Než film někomu pošlete, zeptejte se lidí, kteří v něm jsou.
+Film, data, fotky i hlas zůstávají ve vašem počítači, tenhle repozitář nic nesbírá. **Claude ale vaše data při práci čte**, takže putují do služby Anthropic
+podle podmínek vašeho účtu. Zvolíte-li placený hlas, dostane text vyprávění i ta služba.
 
-## Když něco nejde
-Řekněte to Claudovi. Když neporadí, napište do [Issues](https://github.com/DorianGrey88/rodokmen-film-your-legacy/issues), což je nástěnka hlášení na téhle stránce: co jste dělali, co se stalo,
-jaký máte systém a verzi průvodce. **Nevkládejte jména, zápisy, fotky ani cesty se svým jménem**, hlášení vidí každý, kdo vidí tuhle stránku.
+Žijící vystupují jen křestním jménem, bez fotky a věku, a platí to i pro oslavence. Když program najde porušení, film nevyrobí.
+Zemřel-li někdo před méně než 30 lety, potřebují jeho příběhy a fotky souhlas nejbližších, jinak zazní jen jméno.
 
-Průvodce spouští programy ve vašem počítači a stahuje knihovny z internetu. Čtěte, co Claude navrhuje, než to povolíte.
-Klíče a hesla nikdy nepište do chatu.
+E-maily, telefony a adresy s PSČ z poznámek stromu se do filmu nedostanou. Na adresu bez PSČ program jen upozorní, tu si zkontrolujte sami. Než film někomu pošlete, zeptejte se lidí, kteří v něm jsou.
 
-## Chcete pomoct?
-Nejvíc pomůže nová kulisa nebo zpráva, kde jste se zasekli: [CONTRIBUTING.md](CONTRIBUTING.md). Změny jsou v [CHANGELOG.md](CHANGELOG.md).
+## Zpětná vazba a vaše zkušenosti
+**Chyby a problémy** prosím [založte jako issue na GitHubu](https://github.com/DorianGrey88/rodokmen-film-your-legacy/issues/new/choose) (stačí bezplatný účet).
+Napište, co jste dělali, co se stalo, jaký máte systém a verzi skillu. Hlášení vidí každý, kdo vidí tuhle stránku, proto do něj **nedávejte jména,
+zápisy, fotky ani cesty se svým jménem**.
 
-| Složka | Obsah |
-|---|---|
-| `skills/rodokmen-film-your-legacy/SKILL.md` | průvodce, podle kterého Claude pracuje |
-| `skills/rodokmen-film-your-legacy/reference/` | návody pro štáb |
-| `skills/rodokmen-film-your-legacy/template/` | šablona filmu |
-| `skills/rodokmen-film-your-legacy/tools/` | založení a aktualizace filmu, převod stromu a vzpomínek |
-| `tests/` | automatické zkoušky |
+Stejně cenné je napsat, co fungovalo, kde jste se nudili nebo ztratili a jak to vzala rodina. Nejvíc pomůže nová kulisa, jak na to je v [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Ruční instalace
-Pro toho, komu nejde plugin: stáhněte tuhle stránku jako ZIP (zelené tlačítko Code → Download ZIP), rozbalte ji a složku `skills/rodokmen-film-your-legacy`
-zkopírujte do `.claude/skills/` ve své domovské složce. Potom Claude Code zavřete a otevřete.
+## Bezpečnost
+Skill je obyčejný text (návod pro Clauda) a pár skriptů. Všechno si můžete před instalací prohlédnout tady v repozitáři.
+- **Žádný automaticky spouštěný kód.** Plugin nemá hooky ani MCP servery. Skripty spouští Claude, když je při práci potřebuje.
+- **Kam skripty zapisují:** do složky filmu, do složky podkladů, když začínáte ze stromu nebo vzpomínek, a do dočasných souborů systému. Při instalaci knihoven si npm ukládá i vlastní mezipaměť.
+  Rodokmen jen čtou a při založení filmu zakážou zápis do něj i Claudovi.
+- **Na které servery chodí:** npm (knihovny), remotion.media nebo Google (prohlížeč, který film kreslí), Google (písma) a ElevenLabs, jen když si placený hlas sami zvolíte a potvrdíte.
+  Dobové souvislosti a hudbu hledá Claude na webu. Má pokyn nedávat do vyhledávání jména ani příběhy rodiny a hudbu a ruchy stahuje, až když schválíte seznam.
+- **Klíče a hesla nikdy nepište do chatu.** Klíč k placenému hlasu si vložíte sami do souboru, který má Claude pokyn neotvírat.
+- **Doporučení:** nechte v Claude Code zapnuté schvalování příkazů a instalujte skilly jen od lidí, kterým věříte.
 
 ## Licence a poděkování
-[MIT](LICENSE), Copyright (c) 2026 DorianGrey88. Hudba, písma a programy mají licence vlastní, viz [ASSETS-LICENSES.md](ASSETS-LICENSES.md).
+Skill je pod licencí [MIT](LICENSE): smíte ho volně používat, upravovat a šířit dál, jen zachovejte uvedení autora (DorianGrey88).
+Hudba, písma a programy mají licence vlastní, viz [ASSETS-LICENSES.md](ASSETS-LICENSES.md).
 
-Velké díky patří **Jindřichu Šaršonovi** za skill [rodokmen](https://github.com/sarsonj/rodokmen-skill), na kterém tenhle průvodce staví.
-Co z něj přebíráme, je v [NOTICE.md](NOTICE.md). Tenhle projekt je samostatný a za jeho chyby autor rodokmenu nemůže.
+Velké díky patří **Jindřichu Šaršonovi**, na jehož skillu [rodokmen](https://github.com/sarsonj/rodokmen-skill) tenhle průvodce staví. Podle jeho README
+je postavené i tohle. Co z rodokmenu přebíráme, je v [NOTICE.md](NOTICE.md). Projekt je samostatný a za jeho chyby autor rodokmenu nemůže.

@@ -12,7 +12,7 @@ Cíl: založený projekt a první obrázek, aniž uživatel něco psal do termin
 | internet | instalace, první render (stáhne si prohlížeč), písma | – |
 
 Python ani program na stříhání videa potřeba nejsou. Git potřebuje možná instalace pluginu z GitHubu; film sám ne. **Na čistých Windows to nikdo nezkoušel**, hlásí-li instalace
-pluginu chybu gitu, pomůže <https://git-scm.com> nebo ruční instalace podle konce README.
+pluginu chybu gitu, pomůže <https://git-scm.com> nebo ruční instalace podle README, „Varianta B – ručně“.
 
 ## Postup
 Bez rodokmenu nejdřív povídání o jednom člověku a podklady (`bez-rodokmenu.md`), teprve potom film; jejich složka pak všude níže nahrazuje složku rodokmenu.
