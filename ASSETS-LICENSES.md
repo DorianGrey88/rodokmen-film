@@ -3,7 +3,7 @@
 [Licence MIT](LICENSE) platí pro kód, návody a kreslené kulisy v tomto repozitáři. Všechno ostatní má licenci vlastní.
 
 ## Hudba a zvuky v repozitáři
-Zatím žádné. Do repozitáře smí jen nahrávka, u které je ověřeno, že je **CC0 nebo volné dílo**, a to zvlášť u skladby a zvlášť u nahrávky.
+Zatím žádné, kromě těch, které zní v ukázkovém filmu (níž). Do repozitáře smí jen nahrávka, u které je ověřeno, že je **CC0 nebo volné dílo**, a to zvlášť u skladby a zvlášť u nahrávky.
 Každý soubor tu musí mít řádek:
 
 | Soubor | Co to je a autor | Interpret | Licence | Odkaz na zdroj | Úpravy | Ověřeno dne |
@@ -41,7 +41,7 @@ Nejsou součástí repozitáře, stahují se při instalaci.
 | ostatní balíčky | podle seznamu v `skills/rodokmen-film-your-legacy/template/package.json`, licence má každý u sebe |
 
 ## Hlas
-Hlas do repozitáře nepatří žádný. Podmínky hlasu, který si zvolíte (vlastní nahrávka, ElevenLabs), popisuje
+Hlas do repozitáře nepatří žádný, výjimkou je umělý hlas v ukázkovém filmu. Podmínky hlasu, který si zvolíte (vlastní nahrávka, ElevenLabs), popisuje
 `skills/rodokmen-film-your-legacy/reference/hlas.md`.
 
 ## Převzaté části

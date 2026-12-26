@@ -113,12 +113,12 @@ zapíše ho do souboru `STAV.md` a podle něj strop hlídá.
 | Ochrana žijících | hotová, hlídá ji program |
 | Předlohy: narozeniny, svatba, sraz, vzpomínka na člověka, příběh domu, celá kronika | návody hotové, film podle nich zatím nevznikl |
 | Rozhovor s pamětníkem a jeho skutečný hlas ve filmu | návod a vzor souhlasu hotové, se skutečnou nahrávkou nevyzkoušené |
-| Štáb, návody, kontroly | hotové, na celém filmu nevyzkoušené; zkouška na nastražených chybách proběhla dvakrát, jen na textu a hodnotili ji agenti |
+| Štáb, návody, kontroly | hotové, na dlouhém filmu nevyzkoušené; zkouška na nastražených chybách proběhla dvakrát, jen na textu a hodnotili ji agenti |
 | Uložení a vrácení předchozí verze | hotové |
 | Změna směru uprostřed práce | postup napsaný, **nevyzkoušený** |
 | Kulisy a postavy | kovárna a 38 typů lidí podle řemesla a doby; další kulisy se dají nakreslit podle návodu |
 | Vlastní hlas z telefonu | nástroj je, začátky slov odhaduje podle pauz; zkoušený jen na umělém hlasu, **na živém člověku ne**. Šum odstranit neumí a přeřeknutí nemusí poznat |
-| Placený hlas (ElevenLabs) | nástroj je, **skutečnou službu zatím nevolal** |
+| Placený hlas (ElevenLabs) | nástroj je, **skutečnou službu zatím nevolal**; hlas ukázkového filmu vznikl u té služby mimo tenhle nástroj |
 | Hudba a zvuky | film je umí, soubory si vyberete sami |
 | Upoutávka na výšku, titulky pro nedoslýchavé, knížka v PDF | vyzkoušené na jedné scéně; ne na telefonu, na televizi ani v tiskárně |
 | Slovenská a anglická verze | složená z jedné scény bez hlasu, rodilý mluvčí ji nečetl |
