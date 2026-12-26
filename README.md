@@ -3,6 +3,10 @@
 **Průvodce pro Claude Code, se kterým si vyrobíte animovaný film o svých předcích.** V něm kovář Václav Novák není řádek v tabulce,
 ale člověk, který ještě za tmy rozdělává oheň. Film je česky, s malovanou krajinou a příběhy, které máte doložené nebo si je rodina pamatuje. Vyprávět může někdo z vás, placený hlas, nebo jen titulky.
 
+> **Navazuje na skill [rodokmen](https://github.com/sarsonj/rodokmen-skill) od Jindřicha Šaršona a bez jeho skvělé práce by nevznikl.**
+> Rodokmen vám pomůže předky najít v matrikách a poskládat jejich příběh. My jsme potom hledali cestu, jak to všechno nejlépe podat rodině,
+> aby to zaujalo i toho, kdo by tabulku jmen nikdy neotevřel. Vyšel z toho film a tenhle průvodce, jak si vyrobit vlastní.
+
 ![Kovář u výhně, obrázek ze zkušební scény o vymyšlených Novákových](skills/rodokmen-film-your-legacy/reference/ukazka-kovarna.jpg)
 
 **Podívejte se, co z toho může být:** [Hřebík](https://github.com/DorianGrey88/rodokmen-film-your-legacy/blob/ukazka/hrebik.mp4), krátký film o vymyšlených Novákových, 3 minuty 43 sekund, se zvukem. Kdyby se nepřehrál, stáhněte si ho tlačítkem „Download raw file“.
@@ -159,5 +163,5 @@ zkopírujte do `.claude/skills/` ve své domovské složce. Potom Claude Code za
 ## Licence a poděkování
 [MIT](LICENSE), Copyright (c) 2026 DorianGrey88. Hudba, písma a programy mají licence vlastní, viz [ASSETS-LICENSES.md](ASSETS-LICENSES.md).
 
-Velké díky patří **Jindřichu Šaršonovi**, autorovi skillu [rodokmen](https://github.com/sarsonj/rodokmen-skill), ze kterého tenhle průvodce vychází.
+Velké díky patří **Jindřichu Šaršonovi** za skill [rodokmen](https://github.com/sarsonj/rodokmen-skill), na kterém tenhle průvodce staví.
 Co z něj přebíráme, je v [NOTICE.md](NOTICE.md). Tenhle projekt je samostatný a za jeho chyby autor rodokmenu nemůže.
