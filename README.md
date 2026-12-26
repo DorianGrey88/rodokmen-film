@@ -1,6 +1,6 @@
 # Hřebík
 
-Ukázkový film k [průvodci filmem o rodině](https://github.com/DorianGrey88/rodokmen-film-your-legacy). 3 minuty 43 sekund, česky, se zvukem.
+Ukázkový film k [průvodci filmem o rodině](https://github.com/DorianGrey88/rodokmen-film). 3 minuty 43 sekund, česky, se zvukem.
 
 Kovář Václav Novák v roce 1786 ukove prsten z podkováku a film ho sleduje až do dneška.
 **Rodina Novákových je vymyšlená** a prsten si k ní přidal film. Rodina pochází z ukázky skillu
