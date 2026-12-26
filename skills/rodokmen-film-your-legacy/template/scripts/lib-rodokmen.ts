@@ -13,7 +13,7 @@ import { fileURLToPath } from "node:url";
 import { rozeberVolby } from "./volby.mjs";
 
 /** Verze skillu rodokmen, na které je tento modul vyzkoušený. */
-export const OVERENA_VERZE = "0.12.1";
+export const OVERENA_VERZE = "0.13.1";
 export const NOVY_EXPORT =
   "Obnov ho ve skillu rodokmen (ve složce rodokmenu: cd web && npm run data) a zkus to znovu.";
 

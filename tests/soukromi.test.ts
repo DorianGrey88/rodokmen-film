@@ -408,6 +408,20 @@ test("výřezy zápisů", () => {
   assert.match(zijici.procNeZapis("ukazka_krest_jan_novak_1890")!, /žijící/);
 });
 
+test("výřez zápisu o úmrtí až po 75 letech", () => {
+  const klic = "ukazka_krest_jan_novak_1890";
+  const umrti = (date: string) =>
+    soukromiPro({
+      site: (x) =>
+        void Object.assign(x.records.find((r) => r.key === klic)!, {
+          kind: "Z",
+          date,
+        }),
+    }).s.procNeZapis(klic);
+  assert.match(umrti("3. 4. 1960")!, /mladší než 75 let/);
+  assert.equal(umrti("3. 4. 1950"), null);
+});
+
 test("v repu nejsou soukromé soubory šablony", () => {
   assert.ok(
     !fs.existsSync(

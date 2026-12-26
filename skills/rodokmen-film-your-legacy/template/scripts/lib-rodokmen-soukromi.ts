@@ -346,7 +346,7 @@ export class Soukromi {
       return "je na něm nedávno zemřelá osoba bez souhlasu";
     // na výřezu bývají i sousední zápisy cizích lidí: stejné lhůty, po kterých matriky zveřejňují archivy
     const roky = rokyVTextu(r.date);
-    const lhuta = r.kind === "O" ? 75 : r.kind === "Z" ? 30 : 100;
+    const lhuta = r.kind === "O" || r.kind === "Z" ? 75 : 100;
     if (!roky.length || this.rok - Math.max(...roky) < lhuta)
       return `je mladší než ${lhuta} let nebo nemá rok`;
     return null;

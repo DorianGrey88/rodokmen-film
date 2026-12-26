@@ -17,7 +17,11 @@ import {
 const TADY = path.dirname(fileURLToPath(import.meta.url));
 export const KOREN = path.resolve(TADY, "..");
 export const SKILL = path.join(KOREN, "skills/rodokmen-film-your-legacy");
-export const FIXTURE = path.join(TADY, "fixtures/novakovi-0.12.1");
+/** Ukázková data ze všech ověřených verzí skillu rodokmen, nejnovější poslední. */
+export const VSECHNA_DATA = ["0.12.1", "0.13.1"].map((v) =>
+  path.join(TADY, `fixtures/novakovi-${v}`),
+);
+export const FIXTURE = VSECHNA_DATA[VSECHNA_DATA.length - 1];
 /** Pevné datum, aby testy nestárly spolu s lidmi. */
 export const DNES = new Date("2026-12-25T12:00:00Z");
 export const SOUHLAS = { kdo: "Petr", kdy: "2026-12-20" };
@@ -28,6 +32,8 @@ process.on("exit", () =>
 );
 
 export type Zmeny = {
+  /** složka s ukázkovými daty, jinak nejnovější */
+  zdroj?: string;
   site?: (s: Site) => void;
   zajimavosti?: string;
   pribeh?: string;
@@ -44,7 +50,7 @@ export const prostredi = (z: Zmeny = {}) => {
   uklid.push(slozka);
   const rodokmen = path.join(slozka, "rodokmen");
   const film = path.join(slozka, "film");
-  fs.cpSync(FIXTURE, rodokmen, { recursive: true });
+  fs.cpSync(z.zdroj ?? FIXTURE, rodokmen, { recursive: true });
   const data = (f: string) => path.join(rodokmen, "data", f);
   fs.writeFileSync(data("osoby.py"), "# náhrada pro testy\n");
   if (z.zajimavosti !== undefined)

@@ -42,7 +42,7 @@ přes sedm scén až do dneška. Má 3 minuty 43 sekund, hudbu a skutečné ruch
 **[Pusťte si ho →](https://github.com/DorianGrey88/rodokmen-film-your-legacy/blob/ukazka/hrebik.mp4)** Když se nepřehraje, stáhněte ho tlačítkem „Download raw file“.
 
 ## Co budete potřebovat
-- **Z čeho vyprávět.** Stačí jedno: rodokmen ze skillu [rodokmen](https://github.com/sarsonj/rodokmen-skill) (vyzkoušeno s verzí 0.12.1), strom z internetu
+- **Z čeho vyprávět.** Stačí jedno: rodokmen ze skillu [rodokmen](https://github.com/sarsonj/rodokmen-skill) (vyzkoušeno s verzemi 0.12.1 a 0.13.1), strom z internetu
   nebo programu (soubor GEDCOM), nebo pár fotek a vzpomínek. Úplně postačí jeden člověk a dvě věci, které se mu opravdu staly.
 - **Claude Code** ([jak ho získat](https://code.claude.com/docs)) a placené předplatné Claude, nebo přístup přes API (platí se podle spotřeby).
   Film je dlouhá práce a spotřebuje hodně. Který tarif na něj stačí a kolik večerů zabere, jsme zatím nezměřili. Napoví vám až první scéna.
@@ -53,7 +53,7 @@ přes sedm scén až do dneška. Má 3 minuty 43 sekund, hudbu a skutečné ruch
 
 ## S jakými modely to vzniklo
 - **Stav k 26. 12. 2026 (verze 0.1.0):** skill i ukázkový film vznikly v Claude Code s modelem **Claude Opus 5.6**, včetně pomocníků, kteří kreslí a kontrolují.
-- Jiný model jsme se skillem nezkoušeli. U slabšího počítejte s horší kresbou a s víc opravami.
+- **Používejte Claude Opus 5.6.** S jiným modelem jsme skill nezkoušeli.
 
 ## Instalace
 

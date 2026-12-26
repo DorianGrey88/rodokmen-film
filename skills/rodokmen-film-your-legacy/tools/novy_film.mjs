@@ -24,7 +24,7 @@ import { fileURLToPath } from "node:url";
 
 const SKILL = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SABLONA = path.join(SKILL, "template");
-const OVERENA_VERZE = "0.12.1"; // stejná jako v template/scripts/lib-rodokmen.ts, hlídá to test
+const OVERENA_VERZE = "0.13.1"; // stejná jako v template/scripts/lib-rodokmen.ts, hlídá to test
 const OTISKY = ".sablona/otisky.json";
 const NEKOPIROVAT =
   /^(node_modules|out|dist|voice-raw|\.docasne|\.sablona)(\/|$)|(^|\/)\.env|\.local(\.|\/|$)|^public\/(photos|voice|animatik)(\/|$)|^data\/ukazka|(^|\/)(\.DS_Store|Thumbs\.db|desktop\.ini)$/;

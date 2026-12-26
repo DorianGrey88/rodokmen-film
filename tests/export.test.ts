@@ -18,6 +18,7 @@ import {
 import {
   FIXTURE,
   SOUHLAS,
+  VSECHNA_DATA,
   osoba,
   prostredi,
   skript,
@@ -33,6 +34,14 @@ const sestav = (z: Zmeny = {}) => {
 };
 const najdi = (people: Person[], k: number) =>
   people.find((p) => p.kekule === k)!;
+
+test("data ze všech ověřených verzí rodokmenu projdou až do filmu", () => {
+  for (const zdroj of VSECHNA_DATA) {
+    const { rod, v } = sestav({ zdroj });
+    assert.deepEqual(zkontrolujTvar(rod.site), [], zdroj);
+    assert.equal(v.data.people.length, 261, zdroj);
+  }
+});
 
 test("tvar dat: ukázka projde, rozbitá data se popíší bez rodinných údajů", () => {
   const site = JSON.parse(

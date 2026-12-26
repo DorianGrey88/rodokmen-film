@@ -1,7 +1,7 @@
 # Převzaté části
 
 Tento projekt navazuje na skill [`rodokmen`](https://github.com/sarsonj/rodokmen-skill) od Jindřicha Šaršona.
-Vychází z verze 0.12.1. Skill `rodokmen` tu není přibalený, instaluje se zvlášť.
+Vychází z verze 0.12.1, data čte i z 0.13.1. Skill `rodokmen` tu není přibalený, instaluje se zvlášť.
 
 Tenhle soubor je i ve složce skillu a v každém založeném filmu, protože převzaté části cestují s nimi. Cesty níže platí v repozitáři.
 
@@ -13,7 +13,7 @@ Tenhle soubor je i ve složce skillu a v každém založeném filmu, protože p�
 | `skills/rodokmen-film-your-legacy/template/scripts/lib-rodokmen.ts` | rozbor dat a míst ve faktech, slova, která nejsou povolání (`tools/ged_export.py`, `tools/kontrola.py`); přepsáno |
 | `skills/rodokmen-film-your-legacy/template/scripts/pripravenost.ts` | roky epidemií (`tools/napady.py`), zkráceno |
 | `skills/rodokmen-film-your-legacy/tools/novy_film.mjs` | princip aktualizace, která nepřepíše úpravy uživatele (`tools/novy_projekt.py`); napsáno znovu |
-| `tests/fixtures/novakovi-0.12.1/` | ukázková data vymyšlené rodiny Novákových, beze změny |
+| `tests/fixtures/novakovi-0.12.1/`, `tests/fixtures/novakovi-0.13.1/` | ukázková data vymyšlené rodiny Novákových, beze změny |
 | `skills/rodokmen-film-your-legacy/template/data/ukazka-*.json` | tatáž rodina převedená do formátu filmu |
 
 Rodina Novákových je vymyšlená.

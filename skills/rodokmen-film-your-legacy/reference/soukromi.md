@@ -38,7 +38,7 @@ Skript text nikdy sám neupraví. Ukaž větu uživateli a zeptej se. Rozhodnut�
 | text film nepotřebuje | `vynechat`: označení za ■, např. `"zajimavost:svatba-na-posledni-chvili"` |
 | věta je v pořádku (mluví o dávném jmenovci, dotyčný s ní souhlasí) | `texty`: `{"text": "celá věta", "kdo": "kdo to dovolil", "kdy": "2026-12-20"}` |
 | rodina souhlasí s podrobnostmi o nedávno zemřelém | `osoby`: `{"slug": {"kdo": …, "kdy": …}}` |
-| je na výřezu zápisu někdo nedávno zemřelý nebo je zápis mladší než archivní lhůta (křest 100, sňatek 75, úmrtí 30 let) | `zapisy`: klíč zápisu |
+| je na výřezu zápisu někdo nedávno zemřelý nebo je zápis mladší než archivní lhůta (křest 100, sňatek a úmrtí 75 let) | `zapisy`: klíč zápisu |
 | neví se, jestli člověk žije | `zemreliPotvrzeni`: `{"osoba": "slug", "rok": 1962}`; vypíše je `npm run soukromi -- --koho-se-zeptat` |
 | totéž u sourozence nebo jiného příbuzného | do filmu nic: roky patří do rodokmenu ke jménu, např. „(1865–1920)“, u podkladů bez rodokmenu do `rodina.json` (`umrti`). Bez odpovědi zůstává chráněný; vypíše je stejný příkaz |
 | chránit někoho navíc | `zijiciNavic`: slug, číslo, nebo celé jméno člověka mimo rodokmen |
@@ -59,6 +59,13 @@ Každá fotka potřebuje potvrzení, **kdo všechno na ní je**, i lidé v pozad
 - Bez lidí: `"lide": []` a `"poznamka": "bez lidí"`.
 - Obrázek vložený ručně do `public/` se hlídá stejně, klíč je název souboru bez přípony.
 - Export zahodí metadata (místo pořízení, autor) a název souboru se jménem chráněné osoby nahradí neutrálním.
+
+## Archivy obětí války
+Rodokmen od verze 0.13.0 hledá i v databázích obětí. Do filmu z nich patří **přepis s uvedením zdroje, ne obrázek**:
+- **Arolsen Archives:** kopie karty se nesmí předávat dál, do filmu nikdy.
+- **holocaust.cz:** sken dokumentu jen se svolením archivu, kterému patří. Zdroj: „Databáze obětí holocaustu, Institut Terezínské iniciativy“, odkaz a datum.
+
+Skript původ obrázku nepozná, zkontroluj ho sám podle archivu u zápisu. Takový klíč nedávej do scény ani do `public/`.
 
 ## Citlivá témata
 Sebevražda, dluhy, vězení, rozvod, duševní nemoc, nemanželské dítě a podobně: skript větu ve scénáři zastaví vždy, i u dávných předků.

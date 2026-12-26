@@ -82,6 +82,6 @@ Předělej jen dotčené scény a potvrď je jednotlivě: `--potvrdit --scena ko
 Když se osobě změnila adresa (doplněný rok), skript nabídne novou; ověř jméno a oprav vazbu.
 
 ## Verze a chyby
-- Ověřeno na skillu `rodokmen` 0.12.1. Jiná verze a sedící tvar dat: jedno upozornění a pokračuj.
+- Ověřeno na skillu `rodokmen` 0.12.1 a 0.13.1. Jiná verze a sedící tvar dat: jedno upozornění a pokračuj.
 - „Jiný formát dat“: zastav se. Výpis obsahuje jen názvy polí, uživatel ho může vložit do Issues na GitHubu. Data nepřikládat, export neobcházet.
 - Celé čtení rodokmenu je v `scripts/lib-rodokmen.ts`. Nikde jinde `site.json` nečti.

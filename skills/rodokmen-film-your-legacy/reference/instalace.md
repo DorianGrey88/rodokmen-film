@@ -8,11 +8,13 @@ Cíl: založený projekt a první obrázek, aniž uživatel něco psal do termin
 | Node.js | 20.19 a novější z řady 20, 22.13 a novější z řady 22, nebo 24 a vyšší | `node --version` |
 | místo na disku | aspoň 15 GB volných | hlídá `novy_film.mjs` |
 | paměť | 8 GB a víc | totéž |
-| rodokmen, nebo podklady | projekt ze skillu `rodokmen` (ověřeno na 0.12.1) s obnoveným webovým exportem, nebo převedené podklady podle `bez-rodokmenu.md` | totéž |
+| rodokmen, nebo podklady | projekt ze skillu `rodokmen` (ověřeno na 0.12.1 a 0.13.1) s obnoveným webovým exportem, nebo převedené podklady podle `bez-rodokmenu.md` | totéž |
 | internet | instalace, první render (stáhne si prohlížeč), písma | – |
 
 Python ani program na stříhání videa potřeba nejsou. Git potřebuje možná instalace pluginu z GitHubu; film sám ne. **Na čistých Windows to nikdo nezkoušel**, hlásí-li instalace
 pluginu chybu gitu, pomůže <https://git-scm.com> nebo ruční instalace podle README, „Varianta B – ručně“.
+
+**Model:** používej Claude Opus 5.6. S jiným modelem skill nikdo nezkoušel. Pomocníci běží na stejném modelu jako konverzace; běží-li na jiném, řekni to uživateli na začátku.
 
 ## Postup
 Bez rodokmenu nejdřív povídání o jednom člověku a podklady (`bez-rodokmenu.md`), teprve potom film; jejich složka pak všude níže nahrazuje složku rodokmenu.

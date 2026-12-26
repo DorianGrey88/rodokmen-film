@@ -14,13 +14,14 @@ První verze, zatím nevydaná. Slouží ke zkoušení, krátký ukázkový film
 - Malá sestava, kde tvořivé role hraje jedna konverzace a posuzuje vždy čerstvý agent, a plná sestava.
 
 **Začátek**
-- Ze skillu `rodokmen` (ověřeno na verzi 0.12.1), ze stromu GEDCOM, nebo jen z fotek a vzpomínek.
+- Ze skillu `rodokmen` (ověřeno na verzích 0.12.1 a 0.13.1), ze stromu GEDCOM, nebo jen z fotek a vzpomínek.
 - Bez rodokmenu stačí jeden člověk a věc, která se mu stala, i bez roku a místa. Kontrola připravenosti rozliší, kdy chybí příběh a kdy jen svolení.
 - Založení filmového projektu a jeho aktualizace bez přepsání dat a vlastních úprav.
 - Předlohy podle příležitosti a rozhovor s pamětníkem se vzorem souhlasu.
 
 **Výroba**
 - Ochrana žijících a nedávno zemřelých vynucená skriptem: při nálezu se data nenačtou a film se nevyrenderuje. Kontakty z poznámek stromu se nepřevezmou, titulky se před zápisem kontrolují celé.
+- Výřez zápisu o úmrtí smí do filmu bez souhlasu až po 75 letech, stejně jako knihy úmrtí do archivu (dřív po 30). Karty z Arolsenu a skeny z holocaust.cz jen jako přepis se zdrojem.
 - Šablona filmu v Remotionu: kotvy na slova, pauzy, míchání hudby, kamera, tváře, ruce, předměty, titulky.
 - 38 obecných postav podle řemesla a doby a první kulisa, kovárna, s ukázkovou scénou.
 - Náhledy, hrubý střih z obrázků, render po kusech, kontrola scénáře, měření obrazu a zvuku, balíček podkladů pro porotu.
