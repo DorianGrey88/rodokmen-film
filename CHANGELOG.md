@@ -6,6 +6,9 @@ Nejnovější verze nahoře.
 
 První verze, zatím nevydaná. Slouží ke zkoušení, krátký ukázkový film podle ní vyrobili autoři, nikdo cizí ji ještě nezkoušel.
 
+**Název**
+- Skill se jmenuje `rodokmen-film`, dřív `rodokmen-film-your-legacy`.
+
 **Vedení**
 - Uvítání, výchozí bod, příležitost a jedno doporučení. Každý krok končí tím, kde jsme, co je hotové, co dál a proč.
 - Cesta bez hlasu: fáze hlasu se přeskočí, film má titulky. Krátká cesta s pěti otázkami. Strop, který jde hlídat z čísla, jež opíše uživatel.

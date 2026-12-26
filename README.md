@@ -1,4 +1,6 @@
-# Film o vaší rodině – skill pro Claude Code
+# Rodokmen film
+
+**Nadstavba skillu [rodokmen](https://github.com/sarsonj/rodokmen-skill): animovaný film o vašich předcích.** Začít jde i jen z fotek a vzpomínek. Průvodce pro Claude Code.
 
 ![Čtyři obrazy z filmu Hřebík: chalupa v noci, kovář, Kateřina s prstenem a prsten mezi knoflíky](docs/banner.jpg)
 
@@ -6,7 +8,7 @@ Claude vás provede výrobou animovaného filmu o vašich předcích, **od rodok
 s malovanou krajinou, vyprávěním, hudbou a příběhy, které máte doložené nebo si je rodina pamatuje.
 Je určený pro lidi, kteří nikdy nedělali film ani neprogramují. Technickou práci dělá Claude, vy vyprávíte, rozhodujete a schvalujete.
 
-**Navazuje na skill [rodokmen](https://github.com/sarsonj/rodokmen-skill) od Jindřicha Šaršona a bez jeho skvělé práce by nevznikl.**
+**Navazuje na skill [rodokmen](https://github.com/sarsonj/rodokmen-skill) od Jindřicha Šaršona a bez jeho skvělé práce by nevznikl.** Je to samostatný projekt, ne jeho oficiální součást.
 Rodokmen vám pomůže předky najít v matrikách a poskládat jejich příběh. My jsme potom hledali cestu, jak to všechno nejlépe podat rodině,
 aby to zaujalo i toho, kdo by tabulku jmen nikdy neotevřel. Vyšel z toho **animovaný film na 22 minut** a tenhle průvodce, jak si vyrobit vlastní.
 
@@ -32,18 +34,18 @@ Ten film je soukromý a zůstává v rodině, tady proto ukazujeme jiný, o rodi
 > Kdo chce mít jistotu nebo osobní přístup, ať se obrátí na filmaře. Scénář a doložené příběhy odsud mu můžou posloužit jako podklad.
 >
 > **Děláte filmy, animaci nebo historii?** Každá kritika pomůže. Uvidíte-li chybu v postupu, v kresbě nebo v dobových detailech,
-> [založte issue](https://github.com/DorianGrey88/rodokmen-film-your-legacy/issues).
+> [založte issue](https://github.com/DorianGrey88/rodokmen-film/issues).
 
 **Něco nefunguje, nebo jste se zasekli?**
-[Založte prosím issue na GitHubu →](https://github.com/DorianGrey88/rodokmen-film-your-legacy/issues/new/choose)
+[Založte prosím issue na GitHubu →](https://github.com/DorianGrey88/rodokmen-film/issues/new/choose)
 (víc v části [Zpětná vazba](#zpětná-vazba-a-vaše-zkušenosti)).
 
 ## Jak vypadá film
-[![Václav a Kateřina s prstenem z podkováku, snímek z filmu Hřebík](docs/hrebik.jpg)](https://github.com/DorianGrey88/rodokmen-film-your-legacy/blob/ukazka/hrebik.mp4)
+[![Václav a Kateřina s prstenem z podkováku, snímek z filmu Hřebík](docs/hrebik.jpg)](https://github.com/DorianGrey88/rodokmen-film/blob/ukazka/hrebik.mp4)
 
 Ukázkový film **Hřebík** vypráví o vymyšlené rodině Novákových. V roce 1786 ukove kovář Václav prsten z podkováku a film ho sleduje
 přes sedm scén až do dneška. Má 3 minuty 43 sekund, hudbu a skutečné ruchy. Vypráví ho umělý hlas z placené služby ElevenLabs.
-**[Pusťte si ho →](https://github.com/DorianGrey88/rodokmen-film-your-legacy/blob/ukazka/hrebik.mp4)** Když se nepřehraje, stáhněte ho tlačítkem „Download raw file“.
+**[Pusťte si ho →](https://github.com/DorianGrey88/rodokmen-film/blob/ukazka/hrebik.mp4)** Když se nepřehraje, stáhněte ho tlačítkem „Download raw file“.
 
 ## Co budete potřebovat
 - **Z čeho vyprávět.** Stačí jedno: rodokmen ze skillu [rodokmen](https://github.com/sarsonj/rodokmen-skill) (vyzkoušeno s verzemi 0.12.1 a 0.13.1), strom z internetu
@@ -85,8 +87,8 @@ Nevíte, čím začít? Nainstalujte rovnou tohohle průvodce a zeptejte se ho. 
 ### Varianta A – jako plugin (doporučeno)
 V Claude Code napište postupně:
 ```
-/plugin marketplace add DorianGrey88/rodokmen-film-your-legacy
-/plugin install rodokmen-film-your-legacy@rodokmen-film-your-legacy
+/plugin marketplace add DorianGrey88/rodokmen-film
+/plugin install rodokmen-film@rodokmen-film
 ```
 Pak Claude Code restartujte. Hlásí-li instalace chybu se slovem „git“, doinstalujte [Git](https://git-scm.com) a zkuste to znovu.
 Na čistých Windows jsme instalaci zatím nezkoušeli. Nejde-li to, použijte variantu B.
@@ -94,16 +96,16 @@ Na čistých Windows jsme instalaci zatím nezkoušeli. Nejde-li to, použijte v
 Dokud je tahle stránka soukromá, funguje to jen lidem, kteří k ní mají přístup.
 
 ### Varianta B – ručně
-Stáhněte repozitář (zelené tlačítko **Code → Download ZIP**), rozbalte ho a zkopírujte složku `skills/rodokmen-film-your-legacy` do `~/.claude/skills/`
-(na Windows `C:\Users\<jméno>\.claude\skills\`). Výsledek: `~/.claude/skills/rodokmen-film-your-legacy/SKILL.md`. Pak Claude Code restartujte.
+Stáhněte repozitář (zelené tlačítko **Code → Download ZIP**), rozbalte ho a zkopírujte složku `skills/rodokmen-film` do `~/.claude/skills/`
+(na Windows `C:\Users\<jméno>\.claude\skills\`). Výsledek: `~/.claude/skills/rodokmen-film/SKILL.md`. Pak Claude Code restartujte.
 
 ### Aktualizace
 Claude Code u pluginů od jiných autorů než Anthropic nové verze sám nehlídá.
-- **Automaticky:** jednou v `/plugin` na kartě **Marketplaces** vyberte `rodokmen-film-your-legacy` a zapněte automatické aktualizace (Enable auto-update).
+- **Automaticky:** jednou v `/plugin` na kartě **Marketplaces** vyberte `rodokmen-film` a zapněte automatické aktualizace (Enable auto-update).
 - **Ručně** v terminálu:
   ```
-  claude plugin marketplace update rodokmen-film-your-legacy
-  claude plugin update rodokmen-film-your-legacy@rodokmen-film-your-legacy
+  claude plugin marketplace update rodokmen-film
+  claude plugin update rodokmen-film@rodokmen-film
   ```
 - **Po instalaci variantou B** stáhněte nový ZIP a složku skillu nahraďte novou.
 
@@ -154,7 +156,7 @@ Na začátku si určíte strop, třeba „nejdřív jen vzorová scéna“. Clau
 
 ## Co je v repozitáři
 ```
-skills/rodokmen-film-your-legacy/
+skills/rodokmen-film/
   SKILL.md           průvodce pro Clauda (fáze, pravidla)
   reference/         návody: příběh, doba, styl, hlas, hudba, soukromí, kontrola, předlohy k příležitostem
   tools/             založení a aktualizace filmu, převod stromu a vzpomínek
@@ -163,7 +165,7 @@ tests/               automatické zkoušky
 docs/                plán a obrázky
 .claude-plugin/      instalace jako plugin
 ```
-Ukázkový film leží zvlášť, ve větvi [`ukazka`](https://github.com/DorianGrey88/rodokmen-film-your-legacy/tree/ukazka), aby se nestahoval s pluginem.
+Ukázkový film leží zvlášť, ve větvi [`ukazka`](https://github.com/DorianGrey88/rodokmen-film/tree/ukazka), aby se nestahoval s pluginem.
 
 ## Co umí a co ne
 **Funguje**, vyzkoušené na vymyšlené rodině:
@@ -196,7 +198,7 @@ Zemřel-li někdo před méně než 30 lety, potřebují jeho příběhy a fotky
 E-maily, telefony a adresy s PSČ z poznámek stromu se do filmu nedostanou. Na adresu bez PSČ program jen upozorní, tu si zkontrolujte sami. Než film někomu pošlete, zeptejte se lidí, kteří v něm jsou.
 
 ## Zpětná vazba a vaše zkušenosti
-**Chyby a problémy** prosím [založte jako issue na GitHubu](https://github.com/DorianGrey88/rodokmen-film-your-legacy/issues/new/choose) (stačí bezplatný účet).
+**Chyby a problémy** prosím [založte jako issue na GitHubu](https://github.com/DorianGrey88/rodokmen-film/issues/new/choose) (stačí bezplatný účet).
 Napište, co jste dělali, co se stalo, jaký máte systém a verzi skillu. Hlášení vidí každý, kdo vidí tuhle stránku, proto do něj **nedávejte jména,
 zápisy, fotky ani cesty se svým jménem**.
 

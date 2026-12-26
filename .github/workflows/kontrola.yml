@@ -30,7 +30,7 @@ jobs:
     timeout-minutes: 15
     defaults:
       run:
-        working-directory: skills/rodokmen-film-your-legacy/template
+        working-directory: skills/rodokmen-film/template
     steps:
       - uses: actions/checkout@v4
         with:

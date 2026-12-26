@@ -568,7 +568,7 @@ export const nactiRodokmen = (
   if (vady.length)
     throw new ChybaFilmu(
       `Rodokmen má jiný formát dat, než film zná (verze rodokmenu ${verze}, ověřená ${OVERENA_VERZE}):\n  ${vady.slice(0, 20).join("\n  ")}\n` +
-        "Nahlas to v Issues repa rodokmen-film-your-legacy. Stačí tento výpis, rodinná data nepřikládej.",
+        "Nahlas to v Issues repa rodokmen-film. Stačí tento výpis, rodinná data nepřikládej.",
     );
   if (verze !== OVERENA_VERZE && verze !== film.config.rodokmen.overenaVerze)
     upozorneni.push(

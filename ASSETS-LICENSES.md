@@ -20,7 +20,7 @@ Video je ve větvi `ukazka`. Zdroje hudby, ruchů a hlasu jsou vypsané tam v `R
 
 ## Hudba a zvuky ve vašem filmu
 Co si stáhnete do svého filmu, má licenci podle svého zdroje. Zapisuje se do `public/music/ZDROJE.md` a `public/sfx/ZDROJE.md`
-ve filmu a patří i do závěrečných titulků. Postup je v návodu `skills/rodokmen-film-your-legacy/reference/hudba-a-zvuky.md`.
+ve filmu a patří i do závěrečných titulků. Postup je v návodu `skills/rodokmen-film/reference/hudba-a-zvuky.md`.
 
 ## Písma
 Nejsou přibalená, při práci se načítají z Google Fonts.
@@ -38,11 +38,11 @@ Nejsou součástí repozitáře, stahují se při instalaci.
 |---|---|
 | [Remotion](https://www.remotion.dev) | **vlastní licence:** zdarma pro jednotlivce, neziskovky a firmy do 3 lidí, větší firmy platí ([podmínky](https://www.remotion.dev/license)) |
 | prohlížeč pro kreslení (Chrome Headless Shell) | v `package.json` není, Remotion ho stáhne sám při prvním náhledu, asi 300 MB; platí pro něj licence a podmínky Chromu od Googlu |
-| ostatní balíčky | podle seznamu v `skills/rodokmen-film-your-legacy/template/package.json`, licence má každý u sebe |
+| ostatní balíčky | podle seznamu v `skills/rodokmen-film/template/package.json`, licence má každý u sebe |
 
 ## Hlas
 Hlas do repozitáře nepatří žádný, výjimkou je umělý hlas v ukázkovém filmu. Podmínky hlasu, který si zvolíte (vlastní nahrávka, ElevenLabs), popisuje
-`skills/rodokmen-film-your-legacy/reference/hlas.md`.
+`skills/rodokmen-film/reference/hlas.md`.
 
 ## Převzaté části
 Části převzaté ze skillu `rodokmen` a jejich licence jsou v [NOTICE.md](NOTICE.md).

@@ -1,11 +1,11 @@
 # Film o rodině
 
-Animovaný film podle rodokmenu, 1920 × 1080, česky, v Remotionu. Vyrábí se podle skillu `rodokmen-film-your-legacy`.
+Animovaný film podle rodokmenu, 1920 × 1080, česky, v Remotionu. Vyrábí se podle skillu `rodokmen-film`.
 Uživatel nejspíš neprogramuje. Mluv česky, krátce, bez žargonu.
 
 ## Začátek každé konverzace
 1. Přečti `STAV.md`, potom `docs/zadani.md`, když existuje.
-2. Načti skill `rodokmen-film-your-legacy`: vede fáze a jsou v něm návody. Bez něj nepokračuj, řekni uživateli, že chybí plugin.
+2. Načti skill `rodokmen-film`: vede fáze a jsou v něm návody. Bez něj nepokračuj, řekni uživateli, že chybí plugin.
 3. Dvěma větami řekni, kde jste skončili a co navrhuješ dál.
 
 Na konci kroku aktualizuj `STAV.md` a krátce řekni **kde jsme, co je hotové, co navrhuji dál a proč**, a je-li termín, jestli se stihne. Nejvýš dvě otázky najednou.

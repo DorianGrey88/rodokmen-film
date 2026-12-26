@@ -228,7 +228,7 @@ const hlavni = () => {
   // zdroj webového exportu (site.json) se zapisuje poslední: film podle času pozná, že je aktuální
   zapis(
     "data/osoby.py",
-    "# Není to projekt skillu rodokmen. Podklady vyrobil tools/vstup.mjs skillu rodokmen-film-your-legacy;\n# soubor je tu jen proto, aby je film četl stejnou cestou. Upravuje se rodina.json.\n",
+    "# Není to projekt skillu rodokmen. Podklady vyrobil tools/vstup.mjs skillu rodokmen-film;\n# soubor je tu jen proto, aby je film četl stejnou cestou. Upravuje se rodina.json.\n",
   );
   zapis(".skill_verze", `vstup-${VERZE_VSTUPU}\n`);
   zapis("data/zajimavosti.md", vystup.zajimavosti);

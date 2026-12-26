@@ -11,7 +11,7 @@
 Nabídni to nejvýš jednou, až po hotovém filmu. Nic neposílej sám: počítej s tím, že repozitář bude veřejný a zpátky se to vzít nedá.
 
 ## Postup
-1. **Zkopíruj** kulisu do čisté kopie repozitáře, do `skills/rodokmen-film-your-legacy/template/src/sets/`. Neposílej svůj film ani jeho historii.
+1. **Zkopíruj** kulisu do čisté kopie repozitáře, do `skills/rodokmen-film/template/src/sets/`. Neposílej svůj film ani jeho historii.
 2. **Zobecni.** „Mlýn u řeky, kolem 1800“, ne jméno mlynáře a vsi. Nápisy, znaky a jména ven, nebo jako vstup komponenty.
 3. **Hlavička souboru:** co kreslí, doba a kraj, měřítko, stavy 0–1, dobré záběry, odkud svítí, čím je doba doložená.
 4. **Obrázek nakresli s Novákovými**, ne ze své scény.

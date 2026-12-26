@@ -6,7 +6,7 @@ import {
   rozborData,
   rozborFaktu,
   rozborRoku,
-} from "../skills/rodokmen-film-your-legacy/template/scripts/lib-rodokmen";
+} from "../skills/rodokmen-film/template/scripts/lib-rodokmen";
 
 test("data ve faktech: i nejistá a neúplná", () => {
   const pripady: [

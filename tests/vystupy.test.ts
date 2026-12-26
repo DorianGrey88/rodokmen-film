@@ -11,26 +11,26 @@ import {
   kPrekladu,
   overPreklad,
   slozScript,
-} from "../skills/rodokmen-film-your-legacy/template/scripts/jazyk-prevod";
+} from "../skills/rodokmen-film/template/scripts/jazyk-prevod";
 import {
   poskladej,
   sazba,
   vadyKnizky,
   type Knizka,
-} from "../skills/rodokmen-film-your-legacy/template/scripts/knizka-sazba";
+} from "../skills/rodokmen-film/template/scripts/knizka-sazba";
 import {
   dvojiTitulky,
   vadyTitulku,
-} from "../skills/rodokmen-film-your-legacy/template/scripts/titulky-kontrola";
-import { rozeberVolby } from "../skills/rodokmen-film-your-legacy/template/scripts/volby.mjs";
+} from "../skills/rodokmen-film/template/scripts/titulky-kontrola";
+import { rozeberVolby } from "../skills/rodokmen-film/template/scripts/volby.mjs";
 import {
   overUpoutavku,
   type Okolnosti,
-} from "../skills/rodokmen-film-your-legacy/template/scripts/upoutavka-kontrola";
+} from "../skills/rodokmen-film/template/scripts/upoutavka-kontrola";
 import {
   casyUpoutavky,
   type Upoutavka,
-} from "../skills/rodokmen-film-your-legacy/template/src/vystupy/plan";
+} from "../skills/rodokmen-film/template/src/vystupy/plan";
 import {
   MEZE,
   naRadky,
@@ -38,8 +38,8 @@ import {
   srt,
   titulkyReci,
   vtt,
-} from "../skills/rodokmen-film-your-legacy/template/src/vystupy/titulky";
-import { pevneMezery } from "../skills/rodokmen-film-your-legacy/template/src/vystupy/typografie";
+} from "../skills/rodokmen-film/template/src/vystupy/titulky";
+import { pevneMezery } from "../skills/rodokmen-film/template/src/vystupy/typografie";
 
 const cti = (f: string) =>
   fs.readFileSync(path.join(SKILL, "template", f), "utf8");
@@ -321,7 +321,7 @@ test("překlad: slova programu se do src/texty.ts opravdu doplní", () => {
 });
 
 test("příspěvek: kontrola pozná jméno, nápis, odkaz ven a soubor bez licence", () => {
-  const f = "skills/rodokmen-film-your-legacy/template/src/sets/MlynSet.tsx";
+  const f = "skills/rodokmen-film/template/src/sets/MlynSet.tsx";
   const ma = (obsah: string, co: RegExp, soubor = f) =>
     assert.match(zkontroluj(soubor, obsah).join("\n"), co);
   assert.deepEqual(

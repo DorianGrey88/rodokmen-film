@@ -8,13 +8,13 @@ import {
   doplnTicha,
   slovaZeSouboru,
   sparuj,
-} from "../skills/rodokmen-film-your-legacy/template/scripts/hlas-vloz.mjs";
-import { zmer } from "../skills/rodokmen-film-your-legacy/template/scripts/mereni-zvuku.mjs";
-import type { Scene } from "../skills/rodokmen-film-your-legacy/template/src/lib/data";
+} from "../skills/rodokmen-film/template/scripts/hlas-vloz.mjs";
+import { zmer } from "../skills/rodokmen-film/template/scripts/mereni-zvuku.mjs";
+import type { Scene } from "../skills/rodokmen-film/template/src/lib/data";
 import {
   sceneSfx,
   udery,
-} from "../skills/rodokmen-film-your-legacy/template/src/lib/sfx";
+} from "../skills/rodokmen-film/template/src/lib/sfx";
 
 const T = path.join(SKILL, "template");
 const HZ = 48000;

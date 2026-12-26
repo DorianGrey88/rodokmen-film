@@ -6,7 +6,7 @@ import { test } from "node:test";
 import {
   OVERENA_VERZE,
   nactiFilm,
-} from "../skills/rodokmen-film-your-legacy/template/scripts/lib-rodokmen";
+} from "../skills/rodokmen-film/template/scripts/lib-rodokmen";
 import {
   KOREN,
   SKILL,

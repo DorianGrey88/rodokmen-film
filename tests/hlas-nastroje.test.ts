@@ -12,18 +12,18 @@ import {
   odhadniCasy,
   rozeberText,
   uvnitrVety,
-} from "../skills/rodokmen-film-your-legacy/template/scripts/hlas-casy.mjs";
+} from "../skills/rodokmen-film/template/scripts/hlas-casy.mjs";
 import {
   chybaLidsky,
   kVysloveni,
   ukazkaTextu,
   zEnv,
-} from "../skills/rodokmen-film-your-legacy/template/scripts/hlas-namluv.mjs";
+} from "../skills/rodokmen-film/template/scripts/hlas-namluv.mjs";
 import {
   slovaZeSouboru,
   sparuj,
-} from "../skills/rodokmen-film-your-legacy/template/scripts/hlas-vloz.mjs";
-import { zapisWav } from "../skills/rodokmen-film-your-legacy/template/scripts/hlas-wav.mjs";
+} from "../skills/rodokmen-film/template/scripts/hlas-vloz.mjs";
+import { zapisWav } from "../skills/rodokmen-film/template/scripts/hlas-wav.mjs";
 
 const T = path.join(SKILL, "template");
 const HZ = 48000;

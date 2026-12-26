@@ -8,15 +8,15 @@ import {
   nactiRodokmen,
   type Site,
   type ZdrojOsoba,
-} from "../skills/rodokmen-film-your-legacy/template/scripts/lib-rodokmen";
+} from "../skills/rodokmen-film/template/scripts/lib-rodokmen";
 import {
   Soukromi,
   type MistniSoukromi,
-} from "../skills/rodokmen-film-your-legacy/template/scripts/lib-rodokmen-soukromi";
+} from "../skills/rodokmen-film/template/scripts/lib-rodokmen-soukromi";
 
 const TADY = path.dirname(fileURLToPath(import.meta.url));
 export const KOREN = path.resolve(TADY, "..");
-export const SKILL = path.join(KOREN, "skills/rodokmen-film-your-legacy");
+export const SKILL = path.join(KOREN, "skills/rodokmen-film");
 /** Ukázková data ze všech ověřených verzí skillu rodokmen, nejnovější poslední. */
 export const VSECHNA_DATA = ["0.12.1", "0.13.1"].map((v) =>
   path.join(TADY, `fixtures/novakovi-${v}`),

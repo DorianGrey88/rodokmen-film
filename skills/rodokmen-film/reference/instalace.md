@@ -40,8 +40,8 @@ Složku filmu nezakládej uvnitř rodokmenu ani uvnitř skillu, nástroj to odm�
 
 ## Aktualizace
 Před aktualizací `npm run uloz -- pred-aktualizaci`.
-1. Plugin: `claude plugin marketplace update rodokmen-film-your-legacy`, potom
-   `claude plugin update rodokmen-film-your-legacy@rodokmen-film-your-legacy` a restart.
+1. Plugin: `claude plugin marketplace update rodokmen-film`, potom
+   `claude plugin update rodokmen-film@rodokmen-film` a restart.
 2. Projekt: `node "SKILL_DIR/tools/novy_film.mjs" "<složka filmu>"`. Data ani upravené soubory nepřepíše. Novou verzi upraveného souboru odloží
    do `.sablona/nove/`: porovnej, převezmi změny a odložený soubor smaž.
 3. Změnil-li se `package.json`, po souhlasu se stažením `npm ci`. Potom `npm run check`, `npm run lint`, jeden náhled. Uprostřed rozdělané scény neaktualizuj.

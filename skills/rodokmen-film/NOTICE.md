@@ -9,12 +9,12 @@ Tenhle soubor je i ve složce skillu a v každém založeném filmu, protože p�
 
 | Kde | Co |
 |---|---|
-| `skills/rodokmen-film-your-legacy/template/scripts/lib-rodokmen-soukromi.ts` | lhůty ochrany žijících a nedávno zemřelých, odhad narození podle potomků (`tools/ged_export.py`), slovník citlivých témat (`tools/kontrola.py`); přepsáno do TypeScriptu, zpřísněno a rozšířeno |
-| `skills/rodokmen-film-your-legacy/template/scripts/lib-rodokmen.ts` | rozbor dat a míst ve faktech, slova, která nejsou povolání (`tools/ged_export.py`, `tools/kontrola.py`); přepsáno |
-| `skills/rodokmen-film-your-legacy/template/scripts/pripravenost.ts` | roky epidemií (`tools/napady.py`), zkráceno |
-| `skills/rodokmen-film-your-legacy/tools/novy_film.mjs` | princip aktualizace, která nepřepíše úpravy uživatele (`tools/novy_projekt.py`); napsáno znovu |
+| `skills/rodokmen-film/template/scripts/lib-rodokmen-soukromi.ts` | lhůty ochrany žijících a nedávno zemřelých, odhad narození podle potomků (`tools/ged_export.py`), slovník citlivých témat (`tools/kontrola.py`); přepsáno do TypeScriptu, zpřísněno a rozšířeno |
+| `skills/rodokmen-film/template/scripts/lib-rodokmen.ts` | rozbor dat a míst ve faktech, slova, která nejsou povolání (`tools/ged_export.py`, `tools/kontrola.py`); přepsáno |
+| `skills/rodokmen-film/template/scripts/pripravenost.ts` | roky epidemií (`tools/napady.py`), zkráceno |
+| `skills/rodokmen-film/tools/novy_film.mjs` | princip aktualizace, která nepřepíše úpravy uživatele (`tools/novy_projekt.py`); napsáno znovu |
 | `tests/fixtures/novakovi-0.12.1/`, `tests/fixtures/novakovi-0.13.1/` | ukázková data vymyšlené rodiny Novákových, beze změny |
-| `skills/rodokmen-film-your-legacy/template/data/ukazka-*.json` | tatáž rodina převedená do formátu filmu |
+| `skills/rodokmen-film/template/data/ukazka-*.json` | tatáž rodina převedená do formátu filmu |
 
 Rodina Novákových je vymyšlená.
 

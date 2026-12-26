@@ -143,7 +143,7 @@ export const priKonci = (fn) => {
 
 /** Nejvýš `max()` souběžných náhledů na celém počítači. Vrací funkci, která místo uvolní. */
 export const pockejNaMisto = async (max) => {
-  const slozka = path.join(os.tmpdir(), "rodokmen-film-your-legacy-zamky");
+  const slozka = path.join(os.tmpdir(), "rodokmen-film-zamky");
   fs.mkdirSync(slozka, { recursive: true });
   const zije = (p) => {
     try {

@@ -10,19 +10,19 @@ import {
   nactiRodokmen,
   rozborData,
   zkontrolujTvar,
-} from "../skills/rodokmen-film-your-legacy/template/scripts/lib-rodokmen";
-import { sestavData } from "../skills/rodokmen-film-your-legacy/template/scripts/lib-rodokmen-film";
-import { Soukromi } from "../skills/rodokmen-film-your-legacy/template/scripts/lib-rodokmen-soukromi";
+} from "../skills/rodokmen-film/template/scripts/lib-rodokmen";
+import { sestavData } from "../skills/rodokmen-film/template/scripts/lib-rodokmen-film";
+import { Soukromi } from "../skills/rodokmen-film/template/scripts/lib-rodokmen-soukromi";
 import { DNES, KOREN, SKILL, novyFilm, skript } from "./pomocne";
 
 const { datum, jenRok, misto } = await import(
-  "../skills/rodokmen-film-your-legacy/tools/vstup-datum.mjs" as string
+  "../skills/rodokmen-film/tools/vstup-datum.mjs" as string
 );
 const { dekoduj, jeRozbite, zGedcomu } = await import(
-  "../skills/rodokmen-film-your-legacy/tools/vstup-gedcom.mjs" as string
+  "../skills/rodokmen-film/tools/vstup-gedcom.mjs" as string
 );
 const { sestav } = await import(
-  "../skills/rodokmen-film-your-legacy/tools/vstup-data.mjs" as string
+  "../skills/rodokmen-film/tools/vstup-data.mjs" as string
 );
 
 const VZORY = path.join(KOREN, "tests/fixtures/vstup");
@@ -645,7 +645,7 @@ test("kontakty v poznámkách stromu: telefon a e-mail zmizí i s větou, starý
 
 test("manželka žijícího příbuzného dostane příjmení v ženském tvaru", async () => {
   const { zenskePrijmeni } = await import(
-    "../skills/rodokmen-film-your-legacy/tools/vstup-data.mjs" as string
+    "../skills/rodokmen-film/tools/vstup-data.mjs" as string
   );
   for (const [muz, zena] of [
     ["Veselý", "Veselá"],

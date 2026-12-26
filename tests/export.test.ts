@@ -9,12 +9,12 @@ import {
   nactiRodokmen,
   overZapis,
   zkontrolujTvar,
-} from "../skills/rodokmen-film-your-legacy/template/scripts/lib-rodokmen";
+} from "../skills/rodokmen-film/template/scripts/lib-rodokmen";
 import {
   sestavData,
   zkontrolujFilm,
   type Person,
-} from "../skills/rodokmen-film-your-legacy/template/scripts/lib-rodokmen-film";
+} from "../skills/rodokmen-film/template/scripts/lib-rodokmen-film";
 import {
   FIXTURE,
   SOUHLAS,
@@ -120,7 +120,7 @@ test("rodokmen se jen čte a výstup nikdy neleží v něm", () => {
     /mimo složku filmu/,
   );
   assert.ok(
-    !jeUvnitr(path.join(p.slozka, "rodokmen-film-your-legacy"), p.rodokmen),
+    !jeUvnitr(path.join(p.slozka, "rodokmen-film"), p.rodokmen),
   ); // stejný začátek názvu nestačí
   // odkaz ze složky filmu do rodokmenu
   fs.symlinkSync(p.rodokmen, path.join(p.film, "public"), "junction");

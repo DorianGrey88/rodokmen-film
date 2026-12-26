@@ -2,8 +2,8 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { test } from "node:test";
-import { nactiFilm } from "../skills/rodokmen-film-your-legacy/template/scripts/lib-rodokmen";
-import { textTitulku } from "../skills/rodokmen-film-your-legacy/template/scripts/lib-rodokmen-film";
+import { nactiFilm } from "../skills/rodokmen-film/template/scripts/lib-rodokmen";
+import { textTitulku } from "../skills/rodokmen-film/template/scripts/lib-rodokmen-film";
 import { SOUHLAS, osoba, prostredi, skript, soukromiPro } from "./pomocne";
 
 const nahrad =
@@ -427,7 +427,7 @@ test("v repu nejsou soukromé soubory šablony", () => {
     !fs.existsSync(
       path.join(
         import.meta.dirname,
-        "../skills/rodokmen-film-your-legacy/template/soukromi.local.json",
+        "../skills/rodokmen-film/template/soukromi.local.json",
       ),
     ),
   );

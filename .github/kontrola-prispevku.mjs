@@ -14,7 +14,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const KOREN = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const SABLONA = "skills/rodokmen-film-your-legacy/template/";
+const SABLONA = "skills/rodokmen-film/template/";
 const NEJVIC_KB = 1500;
 
 const JMENA =

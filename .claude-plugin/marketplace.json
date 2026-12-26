@@ -1,5 +1,5 @@
 {
-  "name": "rodokmen-film-your-legacy",
+  "name": "rodokmen-film",
   "owner": {
     "name": "DorianGrey88"
   },
@@ -8,7 +8,7 @@
   },
   "plugins": [
     {
-      "name": "rodokmen-film-your-legacy",
+      "name": "rodokmen-film",
       "source": "./",
       "description": "Animovaný film o vlastním rodu podle rodokmenu – průvodce pro lidi, kteří neprogramují (česky, rozpracovaná verze)."
     }

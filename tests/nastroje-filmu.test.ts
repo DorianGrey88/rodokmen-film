@@ -5,16 +5,16 @@ import fs from "node:fs";
 import path from "node:path";
 import test from "node:test";
 import { KOREN, SKILL, novyFilm, prostredi } from "./pomocne";
-import { pocet } from "../skills/rodokmen-film-your-legacy/template/scripts/cestina";
+import { pocet } from "../skills/rodokmen-film/template/scripts/cestina";
 import {
   podklad,
   svy,
   zmer,
-} from "../skills/rodokmen-film-your-legacy/template/scripts/mereni-zvuku.mjs";
+} from "../skills/rodokmen-film/template/scripts/mereni-zvuku.mjs";
 import {
   sceneSfx,
   udery,
-} from "../skills/rodokmen-film-your-legacy/template/src/lib/sfx";
+} from "../skills/rodokmen-film/template/src/lib/sfx";
 
 const HZ = 48000;
 const wav = (sekund: number, f: (t: number) => number) => ({

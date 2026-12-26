@@ -1,5 +1,5 @@
 ---
-name: rodokmen-film-your-legacy
+name: rodokmen-film
 description: >-
   Průvodce výrobou animovaného filmu o vlastní rodině pro lidi bez zkušeností s filmem i programováním. Začít jde z rodokmenu
   (skill rodokmen), ze stromu v GEDCOM, nebo jen z fotek a vzpomínek. Vede štáb agentů od rozhovoru přes vzorovou scénu k hotovému videu,
@@ -121,5 +121,5 @@ Tabulka může být starší než soubory: skutečný stav je v `package.json` a
 - Nenapodobuj hlas zemřelého a nepředělávej skutečné tváře na fotkách.
 
 ## Hlášení chyb
-<https://github.com/DorianGrey88/rodokmen-film-your-legacy/issues>. Připrav text (verze skillu, systém, příkaz, hláška), odstraň jména,
+<https://github.com/DorianGrey88/rodokmen-film/issues>. Připrav text (verze skillu, systém, příkaz, hláška), odstraň jména,
 věty a cesty se jménem a nech ho odeslat uživatele. Sám nic neposílej.

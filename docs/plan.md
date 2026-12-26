@@ -1,4 +1,4 @@
-# Plán: skill `rodokmen-film-your-legacy`
+# Plán: skill `rodokmen-film`
 
 > **Tohle je původní záměr, ne popis hotového.** Co opravdu existuje a co je vyzkoušené, je v [README](../README.md) a [CHANGELOG](../CHANGELOG.md).
 
@@ -52,7 +52,7 @@ se převede na pravidlo a hlídá se v celém filmu.
 ## 3. Struktura repa
 ```
 .claude-plugin/{plugin.json, marketplace.json}
-skills/rodokmen-film-your-legacy/
+skills/rodokmen-film/
   SKILL.md            fáze a brány, krátce
   reference/          očekávání, příběh, styl, recept na kulisu, hlas, hudba a zdroje, soukromí, kontrola, náklady
   template/           filmový projekt: engine, kulisy, skripty, agenti dramaturg a kontrola-filmu

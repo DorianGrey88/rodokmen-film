@@ -15,8 +15,8 @@ V příkladech vystupují jen vymyšlení Novákovi.
 Založte [issue](../../issues/new/choose). Chybový výpis před odesláním přečtěte: bývá v něm cesta s vaším jménem.
 
 ## Kulisa
-Postup kreslení je v [`nova-kulisa.md`](skills/rodokmen-film-your-legacy/reference/nova-kulisa.md),
-příprava k odeslání v [`sdileni-kulis.md`](skills/rodokmen-film-your-legacy/reference/sdileni-kulis.md).
+Postup kreslení je v [`nova-kulisa.md`](skills/rodokmen-film/reference/nova-kulisa.md),
+příprava k odeslání v [`sdileni-kulis.md`](skills/rodokmen-film/reference/sdileni-kulis.md).
 
 Přijmeme ji, když:
 - [ ] je nakreslená v kódu, bez cizích obrázků a písem,
